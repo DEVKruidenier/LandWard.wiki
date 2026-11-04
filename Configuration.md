@@ -9,6 +9,10 @@ update, it automatically adds only newly introduced configuration keys with thei
 default values. Database credentials, payment settings, world lists and all other
 administrator changes remain untouched.
 
+## Language and storage
+
+`language.default` selects the fallback language. With `language.use-client-locale: true`, a player's Minecraft locale is used when a bundled translation is available. `storage.type` is `sqlite` by default; set it to `mysql` and fill in `storage.mysql` to use MySQL/MariaDB.
+
 ## Claims
 
 ```yaml
@@ -36,9 +40,9 @@ payments:
 
 `free` does not charge players. `experience` charges the configured number of total experience points for every new claimed chunk. `vault` charges the active Vault economy provider (such as EssentialsX Economy); LandWard refuses the claim when Vault or its economy provider is unavailable.
 
-## Language and integrations
+## Rename cost and integrations
 
-`language.default` selects the fallback language. With `language.use-client-locale: true`, a player's Minecraft locale is used when a bundled translation is available.
+`rename.experience-level-cost: 0` makes renaming free. Set a positive number to charge that many XP levels only after a successful native-anvil confirmation.
 
 `integrations.vanilla-spawn-protection.enabled` rejects claims that overlap the
 primary world's built-in `server.properties` `spawn-protection` square. Set it to
