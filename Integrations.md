@@ -20,6 +20,11 @@ When WorldGuard is installed, LandWard refuses a claim that overlaps a protected
 
 When BlueMap, Dynmap, Squaremap or Pl3xMap is installed, LandWard publishes claims in a dedicated, toggleable marker layer. The layer refreshes after a chunk is claimed, unclaimed or renamed.
 
+Each map remains optional; LandWard never opens a web port. If you run more than
+one map plugin, assign a separate web port in each map plugin's own configuration.
+BlueMap may additionally require the server owner to accept its Mojang-resource
+download before it can render maps.
+
 ## Plan
 
 When [Plan](https://github.com/plan-player-analytics/plan) is installed and `integrations.plan.enabled` is `true`, LandWard adds read-only claim statistics to the Plan web panel.
