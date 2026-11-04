@@ -15,6 +15,9 @@ claims:
 
 An empty `enabled-worlds` list permits every world except those explicitly listed under `disabled-worlds`.
 
+These lists scope claims, protection and map markers. Use `enabled-worlds: [world]`
+to keep Creative and Skyblock worlds completely outside LandWard.
+
 ## Payments
 
 ```yaml

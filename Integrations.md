@@ -16,9 +16,9 @@ spawn region.
 
 When WorldGuard is installed, LandWard refuses a claim that overlaps a protected WorldGuard region. This includes typical spawn regions. Configure this under `integrations.worldguard`.
 
-## BlueMap and Dynmap
+## BlueMap, Dynmap, Squaremap and Pl3xMap
 
-When BlueMap or Dynmap is installed, LandWard publishes claims in a dedicated, toggleable marker layer. The layer refreshes after a chunk is claimed or unclaimed.
+When BlueMap, Dynmap, Squaremap or Pl3xMap is installed, LandWard publishes claims in a dedicated, toggleable marker layer. The layer refreshes after a chunk is claimed, unclaimed or renamed.
 
 ## Plan
 
@@ -28,3 +28,9 @@ When [Plan](https://github.com/plan-player-analytics/plan) is installed and `int
 - Per server: number of lands and claimed chunks.
 
 No additional LandWard database table is created for this integration. Plan is a soft dependency, so LandWard starts normally without it.
+
+## PlaceholderAPI
+
+When PlaceholderAPI is installed, LandWard registers `%landward_...%` placeholders:
+`land_name`, `is_owner`, `owned_chunks`, `member_lands`, `current_claim`,
+`current_owner` and `current_chunk_claimed`.
