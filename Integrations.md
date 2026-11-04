@@ -25,6 +25,12 @@ one map plugin, assign a separate web port in each map plugin's own configuratio
 BlueMap may additionally require the server owner to accept its Mojang-resource
 download before it can render maps.
 
+> **Dynmap availability:** LandWard's Dynmap bridge is optional and uses Dynmap's
+> marker API when a compatible Dynmap build is installed. At the time of writing,
+> Dynmap's official releases do not list Paper 26.x support, so it is deliberately
+> not included in the Paper 26.2 test server. Do not install an unofficial port on
+> a production server solely for this integration.
+
 ## Plan
 
 When [Plan](https://github.com/plan-player-analytics/plan) is installed and `integrations.plan.enabled` is `true`, LandWard adds read-only claim statistics to the Plan web panel.
