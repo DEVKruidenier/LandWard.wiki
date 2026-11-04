@@ -1,12 +1,14 @@
 # Commands
 
-All player commands begin with `/claim`.
+The main command is `/claim`. `/land` and `/landward` are equivalent aliases, so
+servers can use the name their players find most natural.
 
 | Command | Description |
 | --- | --- |
-| `/claim` or `/claim help` | Show command help. Players without a land are told to create one. |
+| `/claim` | Claim the current chunk. Players without a land are told to create one first. |
+| `/claim help` | Show command help. |
 | `/claim create <name>` | Create the player's land and claim the current chunk. A player can own one land. |
-| `/claim claim` | Claim the current chunk for the player's land. |
+| `/claim claim` | Compatibility form of `/claim`; it claims the current chunk too. |
 | `/claim unclaim` | Release the current chunk. The first (and only remaining) chunk cannot be released. |
 | `/claim info` | Show information about the current chunk. |
 | `/claim list` | Open the nearby chunk map. |

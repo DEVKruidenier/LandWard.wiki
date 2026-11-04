@@ -2,6 +2,13 @@
 
 `plugins/LandWard/config.yml` controls the installed server.
 
+## Updating safely
+
+LandWard never overwrites an existing value in `config.yml`. On startup after an
+update, it automatically adds only newly introduced configuration keys with their
+default values. Database credentials, payment settings, world lists and all other
+administrator changes remain untouched.
+
 ## Claims
 
 ```yaml
@@ -37,4 +44,4 @@ payments:
 primary world's built-in `server.properties` `spawn-protection` square. Set it to
 `false` only when that area should be claimable.
 
-WorldGuard, BlueMap, Dynmap and Plan settings are in the `integrations` section. With `integrations.worldguard.deny-any-overlap: true`, LandWard refuses a chunk if it overlaps any WorldGuard region, including spawn regions. `integrations.plan.enabled: true` makes land statistics available in Plan's web panel when Plan is installed. An integration setting does not install the dependency; it only enables LandWard's integration when that plugin is present and supported.
+WorldGuard, BlueMap, Dynmap, Squaremap, Pl3xMap, PlaceholderAPI, Plan and combat-tag settings are in the `integrations` section. With `integrations.worldguard.deny-any-overlap: true`, LandWard refuses a chunk if it overlaps any WorldGuard region, including spawn regions. `integrations.plan.enabled: true` makes land statistics available in Plan's web panel when Plan is installed. An integration setting does not install the dependency; it only enables LandWard's integration when that plugin is present and supported.
