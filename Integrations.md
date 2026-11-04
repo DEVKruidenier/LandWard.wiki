@@ -2,6 +2,16 @@
 
 All integrations are optional. LandWard works normally when none are installed.
 
+## Vanilla spawn protection and EssentialsX
+
+LandWard can reserve the primary world's built-in `server.properties`
+`spawn-protection` square, even when no protection plugin is installed. It can
+be disabled with `integrations.vanilla-spawn-protection.enabled`.
+
+EssentialsX AntiBuild and Protect are soft dependencies. They apply their global
+build and interaction rules alongside LandWard; use WorldGuard for a shaped
+spawn region.
+
 ## WorldGuard
 
 When WorldGuard is installed, LandWard refuses a claim that overlaps a protected WorldGuard region. This includes typical spawn regions. Configure this under `integrations.worldguard`.
