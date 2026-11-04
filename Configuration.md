@@ -24,10 +24,24 @@ claims:
   disabled-worlds: []
 ```
 
-LandWard is active in every world except those explicitly listed under `disabled-worlds`.
+LandWard is active in every world except those explicitly listed under `disabled-worlds`. These lists scope claims, protection and map markers.
 
-These lists scope claims, protection and map markers. Use `enabled-worlds: [world]`
-to keep Creative and Skyblock worlds completely outside LandWard.
+## Admin claims
+
+```yaml
+admin-claims:
+  default-name: "" # empty uses the selected language: Safe Zone / Veilige Zone
+  protection:
+    allow-pvp: false
+    allow-hostile-mob-kills: false
+    allow-passive-mob-kills: true
+    allow-containers: false
+    allow-doors: false
+    allow-interactions: false
+    allow-hostile-mob-spawns: false
+```
+
+Admin claims are server-owned purple areas for spawn and other server facilities. They are created from the **Admin claims** map and may overlap WorldGuard and vanilla spawn protection. Trusted members added through Admin claim settings always have full access; the public settings can be changed from that GUI or in this configuration section.
 
 ## Payments
 
