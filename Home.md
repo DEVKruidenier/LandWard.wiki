@@ -12,6 +12,7 @@ LandWard is a Paper plugin for simple, chunk-based survival claims. Players crea
 - [Permissions](Permissions)
 - [Storage](Storage)
 - [Integrations](Integrations)
+- [Release testing](Release-Testing)
 
 ## Requirements
 
