@@ -10,6 +10,7 @@ servers can use the name their players find most natural.
 | `/claim info` | Show the installed LandWard version and author. |
 | `/claim menu` | Open the land-management GUI. |
 | `/claim adminbypass` | Toggle the temporary admin protection bypass. Requires `landward.bypass`; it resets when the player leaves. |
+| `/claim update` | Stage a checksum-verified official GitHub Release JAR for manual installation. Requires `landward.admin`. |
 | `/claimadmin` | Open administration: separate player-claim moderation, admin claims and active-world controls. Requires `landward.admin`. |
 | `/claimadmin reload` | Reload config, language files and map layers. Requires `landward.admin`. |
 | `/claimadmin migrate <sqlite\|mysql> confirm` | Console-only migration to an empty configured target backend. Requires no online players and creates a verified full backup before setting the new backend for the next restart. |
