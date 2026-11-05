@@ -9,6 +9,7 @@ servers can use the name their players find most natural.
 | `/claim help` | Show command help. |
 | `/claim info` | Show the installed LandWard version and author. |
 | `/claim menu` | Open the land-management GUI. |
+| `/claim adminbypass` | Toggle the temporary admin protection bypass. Requires `landward.bypass`; it resets when the player leaves. |
 | `/claimadmin` | Open administration: separate player-claim moderation, admin claims and active-world controls. Requires `landward.admin`. |
 | `/claimadmin reload` | Reload config, language files and map layers. Requires `landward.admin`. |
 
