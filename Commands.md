@@ -12,6 +12,7 @@ servers can use the name their players find most natural.
 | `/claim adminbypass` | Toggle the temporary admin protection bypass. Requires `landward.bypass`; it resets when the player leaves. |
 | `/claimadmin` | Open administration: separate player-claim moderation, admin claims and active-world controls. Requires `landward.admin`. |
 | `/claimadmin reload` | Reload config, language files and map layers. Requires `landward.admin`. |
+| `/claimadmin migrate <sqlite\|mysql> confirm` | Console-only migration to an empty configured target backend. Requires no online players and creates a verified full backup before setting the new backend for the next restart. |
 
 Only the land owner can add members, remove members, rename the land or change rights. Members may belong to multiple lands. The management GUI provides a name-tag action that opens Minecraft's native anvil input; confirm the name by clicking its output slot. A shown vanilla cost label does not deduct XP when `rename.experience-level-cost` is `0`. Legacy typed mutation subcommands redirect to the GUI so every action follows the same confirmation and permission flow.
 
