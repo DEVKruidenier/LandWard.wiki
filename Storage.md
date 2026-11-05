@@ -2,6 +2,8 @@
 
 LandWard supports SQLite out of the box and MySQL for shared or remote storage.
 
+> **Before you begin:** back up `plugins/LandWard/` and ensure no one is online. Migration and maintenance commands are deliberately console-only.
+
 ## SQLite
 
 SQLite is the default. It stores data locally at `plugins/LandWard/landward.db` and needs no separate database service.
@@ -46,3 +48,23 @@ LandWard migrates all lands, claimed chunks, member rights and administrative cl
 4. It compares the complete source and target snapshot. Only then does it set `storage.type`; restart the server to activate the migrated backend.
 
 If a check, backup, import or comparison fails, the active storage remains unchanged. A non-empty target is always refused rather than overwritten.
+
+## Inspecting or clearing a target
+
+Before a migration, query whether a configured backend already has LandWard data:
+
+```text
+claimadmin storage status mysql
+```
+
+If you intentionally want to discard the **LandWard tables only** in a target backend, first make your own backup and then use:
+
+```text
+claimadmin storage clear mysql confirm
+```
+
+The command is console-only and requires no players online. It does not delete databases, database users, server files or tables belonging to other plugins. It exists solely to prepare a target after the administrator has explicitly decided its existing LandWard data can be removed.
+
+---
+
+Next: [Configuration](Configuration) · [Installation](Installation)

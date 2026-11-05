@@ -25,6 +25,8 @@ one map plugin, assign a separate web port in each map plugin's own configuratio
 BlueMap may additionally require the server owner to accept its Mojang-resource
 download before it can render maps.
 
+![Actual BlueMap claim overlay: chunk boundaries follow exact 16×16 chunks.](images/codex-clipboard-9963635d-7113-4cf3-a038-4ecfbc94da43.png)
+
 > **Dynmap availability:** LandWard's Dynmap bridge is optional and uses Dynmap's
 > marker API when a compatible Dynmap build is installed. At the time of writing,
 > Dynmap's official releases do not list Paper 26.x support, so it is deliberately
@@ -45,3 +47,20 @@ No additional LandWard database table is created for this integration. Plan is a
 When PlaceholderAPI is installed, LandWard registers `%landward_...%` placeholders:
 `land_name`, `is_owner`, `owned_chunks`, `member_lands`, `current_claim`,
 `current_owner` and `current_chunk_claimed`.
+
+LandWard registers its internal expansion automatically when PlaceholderAPI is installed. You do **not** download it from eCloud; eCloud is for independently distributed expansions.
+
+## Combat taggers
+
+LandWard can cooperate with configured combat-tag providers so players cannot use claim protection to evade an active PvP fight. The supported integrations are soft dependencies:
+
+- DeluxeCombat
+- CombatLogX
+- PvPManager
+- EternalCombat
+
+When the configured combat-tag bypass is enabled, a tagged player cannot take shelter behind normal claim PvP protection until the tag expires. Command restrictions from the combat plugin itself remain authoritative.
+
+---
+
+Next: [Configuration](Configuration) · [Visual Guide](Visual-Guide)
