@@ -15,7 +15,7 @@ storage:
   type: sqlite
 ```
 
-Language packs live in `plugins/LandWard/lang/`. LandWard includes English, Dutch, German, French and Spanish. Every player-facing message is loaded from these files; `use-client-locale` selects the matching bundled pack when possible, then falls back to `language.default`.
+Language packs live in `plugins/LandWard/lang/`. LandWard includes English, Dutch, German, French, Spanish, Brazilian Portuguese, Italian, Polish, Turkish, Russian, Simplified Chinese, Japanese and Korean. Every player-facing message is loaded from these files; `use-client-locale` selects the matching bundled pack when possible, then falls back to `language.default`.
 
 See [Storage](Storage) before changing the backend.
 

@@ -52,14 +52,9 @@ LandWard registers its internal expansion automatically when PlaceholderAPI is i
 
 ## Combat taggers
 
-LandWard can cooperate with configured combat-tag providers so players cannot use claim protection to evade an active PvP fight. The supported integrations are soft dependencies:
+LandWard has its own short-lived PvP-hit tracker, so the claim-combat safeguard works even when no combat plugin is installed. It can also read configured PlaceholderAPI values from CombatLogX, DeluxeCombat, PvPManager and EternalCombat when their matching PlaceholderAPI expansion is available.
 
-- DeluxeCombat
-- CombatLogX
-- PvPManager
-- EternalCombat
-
-When the configured combat-tag bypass is enabled, a tagged player cannot take shelter behind normal claim PvP protection until the tag expires. Command restrictions from the combat plugin itself remain authoritative.
+When `integrations.combat-tag.claim-pvp-bypass` is enabled, two tagged combatants may continue their PvP encounter inside normal claims until their tag expires. `integrations.combat-tag.block-claim-abandon` also blocks unclaiming while tagged. An unresolved external placeholder is treated as **not tagged**, so a missing expansion cannot lock players out of a command.
 
 ---
 
