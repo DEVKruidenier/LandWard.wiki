@@ -20,12 +20,12 @@ LandWard is an open-source Paper plugin for survival servers that want claims to
 
 Everything in the sidebar is also linked here.
 
-| Getting started | Running LandWard | Project & release |
-| --- | --- | --- |
-| [Installation](Installation) | [Claim Management](Claim-Management) | [Release Testing](Release-Testing) |
-| [Configuration](Configuration) | [Commands](Commands) | [Release Testing](Release-Testing) |
-| [Storage](Storage) | [Permissions](Permissions) | [Release Presentation](Release-Presentation) |
-| [Integrations](Integrations) |  |  |
+| Getting started | Running LandWard |
+| --- | --- |
+| [Installation](Installation) | [Claim Management](Claim-Management) |
+| [Configuration](Configuration) | [Commands](Commands) |
+| [Storage](Storage) | [Permissions](Permissions) |
+| [Integrations](Integrations) |  |
 
 ## Requirements
 
@@ -35,5 +35,3 @@ Everything in the sidebar is also linked here.
 ## Project
 
 - [Source code, releases and issues](https://github.com/DEVKruidenier/LandWard)
-- [Release testing checklist](Release-Testing)
-- [Publication checklist](Release-Presentation)
