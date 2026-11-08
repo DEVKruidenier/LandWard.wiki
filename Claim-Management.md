@@ -9,7 +9,7 @@ LandWard is intentionally built around the Minecraft inventory GUI. There are no
 3. Enter a name in the native anvil window and click the output slot.
 4. Open **Chunk map**. The compass marks your current chunk; click an available grey chunk next to your land to claim it.
 
-![Creating a LandWard land in the real Minecraft GUI.](images/claim.gif)
+![Creating a LandWard land in the real Minecraft GUI.](images/claim-v2.gif)
 
 ## Understanding the chunk map
 
@@ -25,7 +25,7 @@ The tooltip shows the chunk coordinates and owner. By default, you can only
 claim a chunk next to one you already own. Unclaiming always asks for
 confirmation. Server owners can change this in [Configuration](Configuration).
 
-![Navigating the real LandWard chunk map.](images/claimmap.gif)
+![Navigating the real LandWard chunk map.](images/claimmap-v2.gif)
 
 ## Owner controls
 
@@ -51,7 +51,7 @@ Doors, interaction blocks, mob rules and PvP between members are land-wide
 protection rules. They apply to every trusted member of that land. The world's
 own PvP setting always remains the upper limit.
 
-![Configuring member defaults and individual member rights in the real Minecraft GUI.](images/claimsettings.gif)
+![Configuring member defaults and individual member rights in the real Minecraft GUI.](images/claimsettings-v2.gif)
 
 ## Administration and Safe Zones
 
@@ -59,14 +59,14 @@ ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administra
 
 The **Active worlds** screen lets administrators enable or disable LandWard per world.
 
-![Real Minecraft capture of the Active worlds screen.](images/worldsettings.gif)
+![Real Minecraft capture of the Active worlds screen.](images/worldsettings-v2.gif)
 
 Safe Zone settings control public PvP, mob rules, containers, doors and
 interactions. Safe Zone members start with the `admin-claims.member-rights`
 defaults and administrators can customise build, container and protected-entity
 access for each member separately.
 
-![Real Minecraft capture of ClaimAdmin settings.](images/claimadminsettings.gif)
+![Real Minecraft capture of ClaimAdmin settings.](images/claimadminsettings-v2.gif)
 
 ## Members who own a land too
 
