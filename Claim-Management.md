@@ -59,6 +59,10 @@ ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administra
 
 ![Real Minecraft capture of the ClaimAdmin menu.](images/claimadmin.gif)
 
+The **Active worlds** screen lets administrators enable or disable LandWard per world.
+
+![Real Minecraft capture of the Active worlds screen.](images/worldsettings.gif)
+
 Safe Zone settings control public PvP, mob rules, containers, doors and
 interactions. Safe Zone members start with the `admin-claims.member-rights`
 defaults and administrators can customise build, container and protected-entity
