@@ -51,12 +51,17 @@ payments:
 
 rename:
   experience-level-cost: 0
+
+teleportation:
+  player-land-delay-seconds: 2
 ```
 
 - `free` charges nothing.
 - `experience` charges total experience points for each newly claimed chunk.
 - `vault` uses Vault’s active economy provider, such as EssentialsX Economy.
 - `experience-level-cost: 0` keeps renaming free; a positive value charges that many XP levels after a successful anvil confirmation.
+- `player-land-delay-seconds` is the wait before an owner teleports to the first
+  claimed chunk from the land menu. Set it to `0` for an immediate teleport.
 
 ## Player-claim member defaults
 

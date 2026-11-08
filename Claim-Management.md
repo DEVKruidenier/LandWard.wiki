@@ -32,11 +32,16 @@ confirmation. Server owners can change this in [Configuration](Configuration).
 Only an owner can:
 
 - rename the land;
+- teleport to the first claimed chunk from the menu;
 - claim and unclaim chunks;
+- permanently delete the complete land after an explicit confirmation;
 - add or remove members;
 - set the default rules for members;
 - customise the rights of each individual member;
 - open the land map and member management controls.
+
+The owner teleport uses a configurable delay of two seconds by default. It is
+always performed only to an active LandWard world.
 
 ## Member rights
 
