@@ -51,6 +51,11 @@ Downloads: [BlueMap](https://modrinth.com/plugin/bluemap),
 [squaremap](https://modrinth.com/plugin/squaremap), and
 [Pl3xMap](https://hangar.papermc.io/granny/Pl3xMap/).
 
+Install the map plugin build that matches your server software. For example,
+Paper-only BlueMap or squaremap JARs must not be installed on a Spigot server.
+LandWard itself detects every map plugin at runtime and simply leaves that
+integration inactive when it is not installed.
+
 When BlueMap, Squaremap or Pl3xMap is installed, LandWard publishes claims in a dedicated, toggleable marker layer. The layer refreshes after a chunk is claimed, unclaimed or renamed.
 
 ```yaml

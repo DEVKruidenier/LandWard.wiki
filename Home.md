@@ -2,7 +2,7 @@
 
 # LandWard
 
-LandWard is an open-source Paper plugin for survival servers that want claims to feel obvious: create a land, open the map, and click the adjacent chunk you want to protect.
+LandWard is an open-source Paper and Spigot plugin for survival servers that want claims to feel obvious: create a land, open the map, and click the adjacent chunk you want to protect.
 
 | For players | For administrators |
 | --- | --- |
@@ -12,7 +12,7 @@ LandWard is an open-source Paper plugin for survival servers that want claims to
 
 ## Start here
 
-1. [Install LandWard](Installation) on Paper 26.2+.
+1. [Install LandWard](Installation) on Paper or Spigot 26.2+.
 2. Follow the [Claim Management guide](Claim-Management) for the player flow.
 3. Review [Configuration](Configuration) before opening your server.
 
@@ -29,7 +29,7 @@ Everything in the sidebar is also linked here.
 
 ## Requirements
 
-- Paper 26.2 or newer
+- Paper or Spigot 26.2 or newer
 - Java 25 or newer
 
 ## Project
