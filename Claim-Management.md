@@ -55,7 +55,7 @@ own PvP setting always remains the upper limit.
 
 ## Administration and Safe Zones
 
-ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard. From a player-claim detail page, an administrator can teleport to the land, change its owner, review its members, open its chunk map to remove individual chunks, or remove the whole player land after confirmation. Safe Zones have their own map and can also be removed together after confirmation.
+ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard. Selecting a player land opens a focused two-action menu: **Claim map** to remove individual chunks, or **Remove claim** to remove that player's complete land after confirmation. Safe Zones have their own map and can also be removed together after confirmation.
 
 ![Real Minecraft capture of the ClaimAdmin menu.](images/claimadmin.gif)
 
