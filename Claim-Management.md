@@ -25,7 +25,7 @@ The tooltip shows the chunk coordinates and owner. By default, you can only
 claim a chunk next to one you already own. Unclaiming always asks for
 confirmation. Server owners can change this in [Configuration](Configuration).
 
-![Navigating the real LandWard chunk map.](images/claimmap-v2.gif)
+![Navigating the real LandWard chunk map.](images/playerclaims.gif)
 
 ## Owner controls
 
@@ -62,11 +62,11 @@ own PvP setting always remains the upper limit.
 
 ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard. Selecting a player land opens a focused two-action menu: **Claim map** to add free chunks or remove individual chunks, or **Remove claim** to remove that player's complete land after confirmation. Safe Zones have their own map and can also be removed together after confirmation.
 
-![Real Minecraft capture of the Safe Zone claim map.](images/adminclaims-v2.gif)
+![Real Minecraft capture of the Safe Zone claim map.](images/admin-playerclaims.gif)
 
 The **Active worlds** screen lets administrators enable or disable LandWard per world.
 
-![Real Minecraft capture of the Active worlds screen.](images/worldsettings-v2.gif)
+![Real Minecraft capture of the Active worlds screen.](images/worldsettings.gif)
 
 Safe Zone settings control public PvP, mob rules, containers, doors and
 interactions. Safe Zone members start with the `admin-claims.member-rights`
