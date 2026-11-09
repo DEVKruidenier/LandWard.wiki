@@ -9,7 +9,7 @@ LandWard is intentionally built around the Minecraft inventory GUI. There are no
 3. Enter a name in the native anvil window and click the output slot.
 4. Open **Chunk map**. The compass marks your current chunk; click an available grey chunk next to your land to claim it.
 
-![Creating a LandWard land in the real Minecraft GUI.](images/claim-v2.gif)
+![Creating a LandWard land in the real Minecraft GUI.](images/claim.gif)
 
 ## Understanding the chunk map
 
