@@ -6,7 +6,9 @@ Menus use a compact layout with gray glass in unused slots. Settings group comba
 
 The entire bottom row is reserved for navigation, including on chunk maps. A hopper identifies a delete action; a barrier closes the menu. Lists remember your page when returning from management and move back to the last valid page if the final entry is removed.
 
-Lists of worlds, lands and members resize to their contents. Larger lists have previous/next page arrows in the bottom row, so every entry remains accessible.
+Lists of worlds, lands and members resize to their contents. Larger lists have red glass for the previous page and blue glass for the next page in the bottom row. The arrow is the back button.
+
+Functional icons sit directly next to one another in centered rows. Larger settings menus use several centered groups; back and close remain at the bottom corners. Chunk maps retain their spatial grid.
 
 ## Create your first land
 
