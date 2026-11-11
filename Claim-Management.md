@@ -16,6 +16,18 @@ In ClaimAdmin, Player Claims, Safe Zones and Settings sit together at the top ce
 
 Player-land and Safe Zone settings occupy the top row in this order: PvP, building, containers, doors, signs and interactions, entity interactions, passive mobs, hostile mobs, and hostile mob spawning. One empty gray-glass row separates these from member management and player-land renaming, centered in the bottom row between back and close.
 
+Hover over a button to read what it does before clicking. Settings explain their
+effect and whether they change new-member defaults, one member's rights or public
+Safe Zone access. Entity tooltips cover animals, vehicles, armor stands, frames,
+paintings and spawn eggs; separate PvP and mob rules still apply. Navigation,
+page controls, land selection and anvil confirmation also show localized hints.
+Server owners can edit these texts in each language's YAML file; updates add
+missing keys without replacing custom wording.
+
+If the current world disables PvP, the PvP button shows **Unavailable** and explains
+why. Clicking it does not change the stored land or Safe Zone PvP setting. The
+world's rules always take priority, even when a land's own PvP switch is enabled.
+
 ## Create your first land
 
 1. Run `/claim`.
