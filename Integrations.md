@@ -38,6 +38,13 @@ When WorldGuard is installed, LandWard refuses a **player claim** that overlaps
 a protected WorldGuard region. This includes typical spawn regions. ClaimAdmin
 Safe Zones deliberately bypass this overlap check for server-owned areas.
 
+WorldGuard's PvP rules still apply in both player lands and Safe Zones. If PvP
+is denied by the world or by WorldGuard at your current location, the PvP button
+shows **Unavailable** and cannot change the stored setting. The check includes
+the global region and does not use an operator's personal WorldGuard bypass.
+The configuration below controls claim-overlap checks; disabling those checks
+does not disable WorldGuard's own protection.
+
 ```yaml
 integrations:
   worldguard:

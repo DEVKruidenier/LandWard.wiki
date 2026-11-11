@@ -8,7 +8,7 @@ The bottom row contains navigation, including on chunk maps. Settings menus also
 
 Lists of worlds, lands and members resize to their contents. Larger lists have red glass for the previous page and blue glass for the next page in the bottom row. The arrow is the back button.
 
-Functional icons sit directly next to one another in centered rows. Larger settings menus use several centered groups; back and close remain at the bottom corners. Chunk maps retain their spatial grid.
+Functional icons sit directly next to one another in centered rows; back and close remain at the bottom corners. Chunk maps retain their spatial grid.
 
 The information book in your land's main menu is centered above the action buttons and only shows land details.
 
@@ -90,7 +90,7 @@ own PvP setting always remains the upper limit.
 
 ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard. Selecting a player land opens a focused two-action menu: **Claim map** to add free chunks or remove individual chunks, or **Remove claim** to remove that player's complete land after confirmation. Safe Zones have their own map and can also be removed together after confirmation.
 
-![Real Minecraft capture of the Safe Zone claim map.](images/admin-playerclaims.gif)
+![Managing player claims from ClaimAdmin.](images/admin-playerclaims.gif)
 
 The **Active worlds** screen lets administrators enable or disable LandWard per world.
 
@@ -108,8 +108,8 @@ admin-claims:
 ```
 
 Entity interactions do not override the separate PvP or mob-killing switches.
-Safe Zone members start with the `admin-claims.member-rights`
-defaults and administrators can customise build, container and protected-entity
+Safe Zone members start with the configured member-right defaults described in
+[Configuration](Configuration). Administrators can customise build, container and protected-entity
 access for each member separately.
 
 ![Real Minecraft capture of ClaimAdmin settings.](images/claimadminsettings-v2.gif)

@@ -1,12 +1,20 @@
 # Installation
 
-1. Download the latest `LandWard-<version>.jar` from the GitHub Releases page.
+1. Download the latest `LandWard-<version>.jar` from [GitHub Releases](https://github.com/DEVKruidenier/LandWard/releases/latest) or Modrinth.
 2. Stop the Paper or Spigot server.
 3. Put the JAR in `plugins/`.
 4. Start the server once. LandWard creates its configuration and, by default, an SQLite database.
-5. Change language, claim limits or storage only if needed, then restart the server.
+5. If needed, change the language or claim limits and run `/claimadmin reload`.
+   To change the database backend, follow [Storage](Storage).
 
 At startup, the LandWard banner shows the active storage type and the number of loaded claims. If the database cannot be reached, check the server log before changing any data files.
+
+## Choosing a download
+
+The normal JAR from GitHub or Modrinth is the universal build. Hangar distributes
+a smaller `-hangar.jar` with the same LandWard features and fewer bundled SQLite
+platform libraries. Use the universal build on macOS, FreeBSD, Alpine Linux or
+less common ARM systems. Install only one LandWard JAR at a time.
 
 ## Updating
 

@@ -26,7 +26,9 @@ future members only; it does not silently replace existing individual choices.
 
 Doors, interaction blocks, hostile/passive mob rules, hostile spawning and PvP
 between members are settings for the whole player land. PvP always remains
-subject to the world’s own PvP setting. Safe Zone administrators have the same
+subject to the world's PvP setting and WorldGuard's effective region flags.
+When either prohibits PvP at your location, the menu cannot enable it, including
+for operators. Safe Zone administrators have the same
 per-member build, container and entity controls in ClaimAdmin.
 
 Owners always retain full control. Members can be added or removed from the members menu, may belong to multiple lands, and may still own their own separate land.

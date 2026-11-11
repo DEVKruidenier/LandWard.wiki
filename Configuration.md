@@ -127,7 +127,7 @@ When an official release is newer, `/claim update` can download a verified JAR
 to `plugins/LandWard/updates/`. It is deliberately staged only: Paper does not
 provide a safe live replacement for a running plugin's classes, listeners,
 integrations and open storage connections. Stop the server, replace the plugin
-JAR with the staged file, then start Paper normally.
+JAR with the staged file, then start the server normally.
 
 ---
 
