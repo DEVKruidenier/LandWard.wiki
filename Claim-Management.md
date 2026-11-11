@@ -4,6 +4,8 @@ LandWard is intentionally built around the Minecraft inventory GUI. There are no
 
 Menus use a compact layout with gray glass in unused slots. Settings group combat and mobs together, followed by building and access controls. Back navigation is at the bottom-left; the close button is at the bottom-right. The chunk map keeps the compass at slot 22 and uses its bottom-left arrow to return.
 
+The entire bottom row is reserved for navigation, including on chunk maps. A hopper identifies a delete action; a barrier closes the menu. Lists remember your page when returning from management and move back to the last valid page if the final entry is removed.
+
 Lists of worlds, lands and members resize to their contents. Larger lists have previous/next page arrows in the bottom row, so every entry remains accessible.
 
 ## Create your first land
