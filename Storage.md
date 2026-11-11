@@ -64,7 +64,7 @@ This moves all player lands, chunks, Safe Zones, members and settings from
    ```text
    /claimadmin migrate mysql confirm
    ```
-6. Wait for the completion message. LandWard creates a verified migration backup, copies and checks the data, then activates MySQL immediately. It also updates `storage.type` to `mysql` in `config.yml`. No restart or player kick is needed.
+6. Wait for the completion message. LandWard creates a verified migration backup, copies and checks the data, then activates MySQL immediately. It also saves MySQL as the active storage backend in `config.yml`. No restart or player kick is needed.
 
 ## Migration: MySQL / MariaDB → SQLite
 
@@ -88,7 +88,7 @@ Use this when moving back to the local `plugins/LandWard/landward.db` file.
    ```text
    /claimadmin migrate sqlite confirm
    ```
-4. Wait for the completion message. LandWard creates a verified migration backup, copies and checks the data, then activates SQLite immediately. It also updates `storage.type` to `sqlite` in `config.yml`. No restart or player kick is needed.
+4. Wait for the completion message. LandWard creates a verified migration backup, copies and checks the data, then activates SQLite immediately. It also saves SQLite as the active storage backend in `config.yml`. No restart or player kick is needed.
 
 ## If the target is not empty
 
