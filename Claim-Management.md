@@ -12,7 +12,7 @@ Functional icons sit directly next to one another in centered rows. Larger setti
 
 The information book in your land's main menu is centered above the action buttons and only shows land details.
 
-In ClaimAdmin, the Player Claims map is at the top center. The bottom center groups Worlds, Delete and Reload in that order.
+In ClaimAdmin, Player Claims, Safe Zones and Settings sit together at the top center. The middle row is empty. The bottom center groups Worlds, Delete and Reload in that order.
 
 Player-land and Safe Zone settings occupy the top row in this order: PvP, building, containers, doors, signs and interactions, entity interactions, passive mobs, hostile mobs, and hostile mob spawning. One empty gray-glass row separates these from member management and player-land renaming, centered in the bottom row between back and close.
 
