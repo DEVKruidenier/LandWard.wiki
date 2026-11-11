@@ -22,6 +22,18 @@ Stop the server, back up `plugins/LandWard/`, then replace only the plugin JAR. 
 
 When `/claim info` or `/landward info` shows **Outdated**, an administrator can click it or run `/claim update` or `/landward update`. LandWard downloads the verified JAR into `plugins/LandWard/updates/`; it does not replace the running plugin. Stop the server, replace the JAR with the downloaded file, then start the server normally.
 
+**From 1.0.2.0:** info and update commands work even in worlds where claiming is disabled. They
+check the latest official GitHub release instead of relying on the server's
+startup result. The update click targets LandWard directly, so another plugin's
+`/claim` command cannot intercept it. Downloads use the universal JAR and verify
+its GitHub checksum; drafts and beta releases are not selected automatically.
+
+From 1.0.2.0, when an update is available, the console shows the installed version, latest
+version and download link. Operators and players with `landward.pladmin` receive
+the same information when joining, unless login notices are disabled in
+[Configuration](Configuration). `landward.admin` is still required to download
+an update through a command.
+
 ---
 
 Next: [Configuration](Configuration) · [Claim Management](Claim-Management)

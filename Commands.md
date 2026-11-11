@@ -13,6 +13,11 @@ LandWard keeps the public command surface deliberately small. Players manage lan
 | `/claim bypass` | Turns the temporary admin protection bypass on or off. It requires `landward.bypass` and resets when you log out. |
 | `/claim update` | Downloads the latest verified release so you can install it after stopping the server. Requires `landward.admin`. |
 
+**From 1.0.2.0:** `/claim info` and `/claim update`, including their `/landward` aliases, are not
+restricted to active claim worlds. Both refresh the official GitHub release
+information. The clickable update status targets LandWard's namespaced command
+to avoid conflicts with other plugins using `/claim`.
+
 For the complete player flow—creating a land, the native anvil screen, chunk-map colours, membership and owner controls—see [Claim Management](Claim-Management).
 
 ## Administration

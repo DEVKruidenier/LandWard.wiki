@@ -122,6 +122,8 @@ See [Integrations](Integrations) for what each bridge does.
 ```yaml
 updates:
   enabled: true
+  # Login notices are available from LandWard 1.0.2.0.
+  notify-on-join: true
   maximum-download-megabytes: 32
 ```
 
@@ -130,6 +132,11 @@ to `plugins/LandWard/updates/`. It is deliberately staged only: Paper does not
 provide a safe live replacement for a running plugin's classes, listeners,
 integrations and open storage connections. Stop the server, replace the plugin
 JAR with the staged file, then start the server normally.
+
+From 1.0.2.0, with `notify-on-join: true`, operators and players with `landward.pladmin` see
+a colored update summary after joining when a newer official release exists.
+Set it to `false` to disable login notices while keeping update checks and the
+console summary. Setting `enabled: false` disables release checks entirely.
 
 ---
 

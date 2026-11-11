@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | `landward.use` | Everyone | Use `/claim`, `/land` and `/landward`. |
 | `landward.admin` | Operators | Use ClaimAdmin, reload and release staging. |
+| `landward.pladmin` | Operators | From 1.0.2.0: receive update notifications when joining. This does not grant download or claim-administration access. |
 | `landward.bypass` | Operators | Allows `/claim bypass`; it does **not** bypass claims until the holder deliberately enables it. |
 | `landward.dbadmin` | Operators | Use storage migration and storage maintenance. |
 
