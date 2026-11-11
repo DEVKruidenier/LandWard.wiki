@@ -2,6 +2,10 @@
 
 LandWard is intentionally built around the Minecraft inventory GUI. There are no golden shovels, selection wands or claim-shop steps.
 
+Menus use a compact layout with gray glass in unused slots. Settings group combat and mobs together, followed by building and access controls. Back navigation is at the bottom-left; the close button is at the bottom-right. The chunk map keeps the compass at slot 22 and uses its bottom-left arrow to return.
+
+Lists of worlds, lands and members resize to their contents. Larger lists have previous/next page arrows in the bottom row, so every entry remains accessible.
+
 ## Create your first land
 
 1. Run `/claim`.
