@@ -2,13 +2,19 @@
 
 LandWard is intentionally built around the Minecraft inventory GUI. There are no golden shovels, selection wands or claim-shop steps.
 
-Menus use a compact layout with gray glass in unused slots. Settings group combat and mobs together, followed by building and access controls. Back navigation is at the bottom-left; the close button is at the bottom-right. The chunk map keeps the compass at slot 22 and uses its bottom-left arrow to return.
+Menus use a compact layout with gray glass in unused slots. Settings follow the fixed order described below. Back navigation is at the bottom-left; the close button is at the bottom-right. The chunk map keeps the compass at slot 22 and uses its bottom-left arrow to return.
 
-The entire bottom row is reserved for navigation, including on chunk maps. A hopper identifies a delete action; a barrier closes the menu. Lists remember your page when returning from management and move back to the last valid page if the final entry is removed.
+The bottom row contains navigation, including on chunk maps. Settings menus also place member management and player-land renaming in the center of that row, between back and close. The player and admin main menus put their hopper delete button in the bottom center; a barrier closes the menu. Lists remember your page when returning from management and move back to the last valid page if the final entry is removed.
 
 Lists of worlds, lands and members resize to their contents. Larger lists have red glass for the previous page and blue glass for the next page in the bottom row. The arrow is the back button.
 
 Functional icons sit directly next to one another in centered rows. Larger settings menus use several centered groups; back and close remain at the bottom corners. Chunk maps retain their spatial grid.
+
+The information book in your land's main menu is centered above the action buttons and only shows land details.
+
+In ClaimAdmin, the Player Claims map is at the top center. The bottom center groups Worlds, Delete and Reload in that order.
+
+Player-land and Safe Zone settings occupy the top row in this order: PvP, building, containers, doors, signs and interactions, entity interactions, passive mobs, hostile mobs, and hostile mob spawning. One empty gray-glass row separates these from member management and player-land renaming, centered in the bottom row between back and close.
 
 ## Create your first land
 
@@ -76,8 +82,19 @@ The **Active worlds** screen lets administrators enable or disable LandWard per 
 
 ![Real Minecraft capture of the Active worlds screen.](images/worldsettings.gif)
 
-Safe Zone settings control public PvP, mob rules, containers, doors and
-interactions. Safe Zone members start with the `admin-claims.member-rights`
+Safe Zone settings control public PvP, mob rules, building, entity interactions,
+containers, doors and signs. Public building and entity interactions are disabled
+by default; their config settings are:
+
+```yaml
+admin-claims:
+  protection:
+    allow-build: false
+    allow-entities: false
+```
+
+Entity interactions do not override the separate PvP or mob-killing switches.
+Safe Zone members start with the `admin-claims.member-rights`
 defaults and administrators can customise build, container and protected-entity
 access for each member separately.
 

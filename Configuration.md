@@ -92,6 +92,8 @@ admin-claims:
     containers: true
     entities: true
   protection:
+    allow-build: false
+    allow-entities: false
     allow-pvp: false
     allow-hostile-mob-kills: false
     allow-passive-mob-kills: true
