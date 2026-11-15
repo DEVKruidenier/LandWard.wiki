@@ -80,6 +80,8 @@ for that person. The member-specific value takes priority over the land's
 default. Changing the land default affects members added afterwards; it never
 silently replaces a member's individual choice.
 
+Owners can use their own doors and interaction blocks even when member access is disabled.
+
 Doors, interaction blocks, mob rules and PvP between members are land-wide
 protection rules. They apply to every trusted member of that land. The world's
 own PvP setting always remains the upper limit.
@@ -88,9 +90,9 @@ own PvP setting always remains the upper limit.
 
 ## Administration and Safe Zones
 
-ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard. In release 1.0.2.0, selecting a player land opens **Claim map** and **Remove claim**. The map lets you add free chunks or remove individual chunks; removing the complete land requires confirmation. Safe Zones have their own map and can also be removed together after confirmation.
+ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard. The map lets you add free chunks or remove individual chunks; removing the complete land requires confirmation. Safe Zones have their own map and can also be removed together after confirmation.
 
-**Upcoming bugfix:** selecting a player land opens its full management menu:
+**Since 1.0.2.1:** selecting a player land opens its full management menu:
 **Teleport to claim**, **Change owner**, **Statistics**, **Members**, **Claim map**
 and **Remove claim**. Opening the map shows the selected land without moving
 you. Only **Teleport to claim** teleports you. The compass marks your actual

@@ -11,10 +11,11 @@ At startup, the LandWard banner shows the active storage type and the number of 
 
 ## Choosing a download
 
-The normal JAR from GitHub or Modrinth is the universal build. Hangar distributes
-a smaller `-hangar.jar` with the same LandWard features and fewer bundled SQLite
-platform libraries. Use the universal build on macOS, FreeBSD, Alpine Linux or
-less common ARM systems. Install only one LandWard JAR at a time.
+Since 1.0.2.1, GitHub, Modrinth and Hangar distribute the same compact universal
+JAR. LandWard uses the SQLite and MySQL drivers supplied by supported Paper and
+Spigot servers; no extra libraries or plugins need to be installed. Older
+1.0.2.0 downloads retain their original packaging. Install only one LandWard JAR
+at a time.
 
 ## Updating
 
