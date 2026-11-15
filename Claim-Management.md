@@ -80,7 +80,8 @@ for that person. The member-specific value takes priority over the land's
 default. Changing the land default affects members added afterwards; it never
 silently replaces a member's individual choice.
 
-Owners can use their own doors and interaction blocks even when member access is disabled.
+Since 1.0.2.1, a bug no longer blocks owners from using their own doors and
+interaction blocks when member access is disabled.
 
 Doors, interaction blocks, mob rules and PvP between members are land-wide
 protection rules. They apply to every trusted member of that land. The world's
