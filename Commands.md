@@ -1,6 +1,6 @@
 # Commands
 
-Upcoming 1.0.2.2: update notices describe `/landward update`, its
+Since 1.0.2.2: update notices describe `/landward update`, its
 `landward.admin` requirement and the download location. Receiving a notice with
 `landward.pladmin` does not grant permission to download an update.
 

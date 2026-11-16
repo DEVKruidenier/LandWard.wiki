@@ -19,7 +19,7 @@ at a time.
 
 ## Updating
 
-Upcoming 1.0.2.2: console and login notices explain that `/landward update`
+Since 1.0.2.2: console and login notices explain that `/landward update`
 requires `landward.admin` and downloads into `plugins/LandWard/updates/` without
 replacing the active plugin. Verified downloads retain the original GitHub asset
 filename. An identical verified existing download can be reused; a different

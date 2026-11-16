@@ -110,15 +110,32 @@ When PlaceholderAPI is installed, LandWard registers these placeholders:
 
 | Placeholder | Returns |
 | --- | --- |
-| `%landward_land_name%` | The player's owned land name, or `none`. |
+| `%landward_land_name%` | The player's owned land name; since 1.0.2.2, configurable translated fallback when absent (empty by default). |
 | `%landward_is_owner%` | `true` when the player owns a land; otherwise `false`. |
 | `%landward_owned_chunks%` | Number of chunks in the player's owned land, or `0`. |
 | `%landward_member_lands%` | Number of other lands the player belongs to. |
-| `%landward_current_claim%` | Name of the land in the player's current chunk. Upcoming 1.0.2.2: empty string in wilderness; 1.0.2.1 and earlier return `none`. Includes Safe Zone names. |
-| `%landward_current_owner%` | Owner name of the current claimed chunk, or `none`. |
+| `%landward_current_claim%` | Name of the land in the player's current chunk, including Safe Zones. Since 1.0.2.2: configurable translated fallback in wilderness, empty by default. |
+| `%landward_current_owner%` | Owner name of the current chunk. Since 1.0.2.2: configurable translated fallback in wilderness (empty by default), or a translated Server label in Safe Zones. |
 | `%landward_current_chunk_claimed%` | `true` when the player's current chunk is claimed; otherwise `false`. |
 
 LandWard registers this expansion automatically. You do **not** download it from eCloud.
+
+Since 1.0.2.2, configure optional labels with language keys. Keep the double quotes;
+`""` means an empty value. To enable text, put the key inside those quotes:
+
+```yaml
+placeholders:
+  unclaimed-land-name: "placeholders.unclaimed"
+  no-land-name: "placeholders.no-land"
+  unclaimed-owner-name: "placeholders.unclaimed"
+  server-owner-name: "placeholders.server-owner"
+```
+
+The first three values default to `""`. Edit the matching entries in
+`lang/<locale>.yml`: English defaults are Unclaimed, No land and Server;
+Dutch defaults are Ongeclaimd, Geen land and Server. Text follows the requested
+player's language; offline owner requests use `language.default`. Real land and
+player names are unchanged. Numeric and boolean values are not translated.
 
 ## Combat taggers
 
