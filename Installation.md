@@ -19,6 +19,12 @@ at a time.
 
 ## Updating
 
+Upcoming 1.0.2.2: console and login notices explain that `/landward update`
+requires `landward.admin` and downloads into `plugins/LandWard/updates/` without
+replacing the active plugin. Verified downloads retain the original GitHub asset
+filename. An identical verified existing download can be reused; a different
+existing file is preserved and the download reports a failure.
+
 Stop the server, back up `plugins/LandWard/`, then replace only the plugin JAR. Never delete the database during an update unless you intentionally want to remove every land.
 
 When `/claim info` or `/landward info` shows **Outdated**, an administrator can click it or run `/claim update` or `/landward update`. LandWard downloads the verified JAR into `plugins/LandWard/updates/`; it does not replace the running plugin. Stop the server, replace the JAR with the downloaded file, then start the server normally.
