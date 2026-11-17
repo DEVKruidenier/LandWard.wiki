@@ -1,6 +1,6 @@
 # Permissions
 
-Upcoming **1.0.3.0** adds named warp limits: positive explicit numeric nodes such
+**LandWard 1.0.3.0** adds named warp limits: positive explicit numeric nodes such
 as `landward.warps.5` grant that limit; the highest numeric node wins. Without one,
 the configured base limit applies. Explicit `landward.warps.unlimited` grants no
 limit and is false by default, including for operators. Owners manage warps;

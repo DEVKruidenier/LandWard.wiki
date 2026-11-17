@@ -1,7 +1,6 @@
 # Protection settings and named warps
 
-These features are upcoming in **1.0.3.0** and are currently available only in
-development test builds. They are not included in the released 1.0.2.2 JAR.
+These features are available from **LandWard 1.0.3.0**.
 
 ## Environment settings
 

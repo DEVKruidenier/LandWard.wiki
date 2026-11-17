@@ -1,6 +1,6 @@
 # Configuration
 
-Upcoming **1.0.3.0** adds `player-claims.environment`,
+**LandWard 1.0.3.0** adds `player-claims.environment`,
 `admin-claims.environment`, `teleportation.warps.base-limit`,
 `teleportation.warp-delay-seconds` and `teleportation.admin-warp-delay-seconds`.
 These environment sections define defaults for new lands, not global overrides.

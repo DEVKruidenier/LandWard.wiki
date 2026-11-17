@@ -1,6 +1,6 @@
 # Storage
 
-Upcoming **1.0.3.0** stores per-land environmental settings and precise named warps
+Since **1.0.3.0** stores per-land environmental settings and precise named warps
 in SQLite/MySQL and includes them in both live migration directions and version-4
 backups. Older backups remain readable. Do not downgrade a data directory that
 has been used with a newer schema without restoring its matching backup. See

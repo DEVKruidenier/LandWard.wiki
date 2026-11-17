@@ -1,6 +1,6 @@
 # Claim Management
 
-Upcoming **1.0.3.0** adds settings categories for Access & members, Environment &
+**LandWard 1.0.3.0** adds settings categories for Access & members, Environment &
 damage and named Warps. See [Protection and Warps](Protection-and-Warps) for the
 new controls, safe migration defaults and teleport requirements. The existing
 nine access controls keep their ordering in their own submenu.
