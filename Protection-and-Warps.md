@@ -5,7 +5,8 @@ development test builds. They are not included in the released 1.0.2.2 JAR.
 
 ## Environment settings
 
-Open your land settings, then **Environment and damage**. Administrators can open
+Open your land settings, then **Environment and damage**. Warps have their own
+button directly in the land's main menu. Administrators can open
 these settings for a selected player land or for the Safe Zone in `/claimadmin`.
 The owner or an authorized administrator may change them. Member access remains
 in the separate **Access and members** menu, with its existing nine controls.
@@ -55,7 +56,7 @@ overwriting custom values.
 
 ## Named player-land warps
 
-Owners use **Warps** in their land settings to create a destination at their
+Owners use **Warps** in their land's main menu to create a destination at their
 precise current position, including world, coordinates and facing direction.
 The position must be inside a chunk of that land. Enter the name in the native
 anvil field and confirm the output item. Names contain 1–24 letters, numbers,
@@ -95,7 +96,9 @@ Access, world activation, destination ownership and safety are checked again whe
 the teleport executes. LandWard requires an already loaded world. Previously
 generated destination chunks can be loaded without generating new terrain;
 unavailable or ungenerated chunks are rejected. The player needs solid
-support and clear standing space, without fire, lava, suffocation or other known
+support and clear standing space, using actual collision shapes so carpets,
+slabs and low indoor ceilings are checked at their precise height. Fire, lava,
+suffocation and other known
 hazards. Unsafe or unavailable targets fail with localized feedback; no fallback
 teleport is attempted. Existing land-owner teleport remains available separately.
 
