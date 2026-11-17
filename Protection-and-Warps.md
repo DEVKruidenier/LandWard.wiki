@@ -34,7 +34,9 @@ including burn events where the original ignition block is unknown.
 
 Water/lava crossing between different lands or between claims and wilderness
 remains blocked in both directions, even when internal flow is allowed. Piston
-and hopper protection remain separate. LandWard never overrides world gamerules,
+and hopper protection remain separate. The mob block-change switch does not grant
+non-mob entity placement rights; existing falling-block protection is retained.
+Normal crop growth is not controlled by this switch. LandWard never overrides world gamerules,
 WorldGuard or an event already cancelled by another plugin. Disabled worlds have
 no LandWard gameplay protection.
 
