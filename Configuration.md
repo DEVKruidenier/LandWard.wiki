@@ -1,5 +1,11 @@
 # Configuration
 
+Upcoming **1.0.3.0** adds `player-claims.environment`,
+`admin-claims.environment`, `teleportation.warps.base-limit`,
+`teleportation.warp-delay-seconds` and `teleportation.admin-warp-delay-seconds`.
+These environment sections define defaults for new lands, not global overrides.
+See [Protection and Warps](Protection-and-Warps) for all settings and upgrade behavior.
+
 `plugins/LandWard/config.yml` contains all LandWard settings. Each setting has an English explanation in the file itself.
 
 `plugin-version` at the top is informational only. LandWard sets it to the

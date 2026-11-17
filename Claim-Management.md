@@ -1,5 +1,10 @@
 # Claim Management
 
+Upcoming **1.0.3.0** adds settings categories for Access & members, Environment &
+damage and named Warps. See [Protection and Warps](Protection-and-Warps) for the
+new controls, safe migration defaults and teleport requirements. The existing
+nine access controls keep their ordering in their own submenu.
+
 LandWard is intentionally built around the Minecraft inventory GUI. There are no golden shovels, selection wands or claim-shop steps.
 
 Menus use a compact layout with gray glass in unused slots. Settings follow the fixed order described below. Back navigation is at the bottom-left; the close button is at the bottom-right. The chunk map keeps the compass at slot 22 and uses its bottom-left arrow to return.

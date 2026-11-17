@@ -1,5 +1,11 @@
 # Storage
 
+Upcoming **1.0.3.0** stores per-land environmental settings and precise named warps
+in SQLite/MySQL and includes them in both live migration directions and version-4
+backups. Older backups remain readable. Do not downgrade a data directory that
+has been used with a newer schema without restoring its matching backup. See
+[Protection and Warps](Protection-and-Warps).
+
 LandWard uses SQLite by default. Use MySQL/MariaDB when you want a separate database server.
 
 > **Before you begin:** migration requires `landward.dbadmin` (operators have it by default). Players may stay online; LandWard briefly pauses claim changes during the migration. LandWard creates and checks its own migration backup automatically.
