@@ -1,6 +1,6 @@
 # Installation
 
-Supported servers: **Paper 26.2/26.3 and Spigot 26.2/26.3**, with Java 25. The Spigot 26.3 combination has been confirmed in-game by the project owner.
+Supported servers: **Paper 26.2/26.3 and Spigot 26.2/26.3**, with Java 25.
 
 1. Download the latest `LandWard-<version>.jar` from [GitHub Releases](https://github.com/DEVKruidenier/LandWard/releases/latest) or Modrinth.
 2. Stop the Paper or Spigot server.
