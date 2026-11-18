@@ -9,6 +9,15 @@
 
 At startup, the LandWard banner shows the active storage type and the number of loaded claims. If the database cannot be reached, check the server log before changing any data files.
 
+## Velocity proxy
+
+Tested combination: **Velocity 4.3.1 build 45**, **Paper 26.2 backend**, modern
+player-information forwarding. A player test confirmed this setup works.
+Install LandWard only on the Paper backend, not in the proxy's `plugins/` folder.
+Configure matching modern forwarding on Velocity and Paper; see the
+[Velocity forwarding guide](https://docs.papermc.io/velocity/player-information-forwarding/).
+This confirms the tested combination, not every Velocity or backend version.
+
 ## Choosing a download
 
 Since 1.0.2.1, GitHub, Modrinth and Hangar distribute the same compact universal
