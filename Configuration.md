@@ -125,6 +125,9 @@ uses that integration when the other plugin is installed.
 
 See [Integrations](Integrations) for what each bridge does.
 
+See [Anonymous metrics](Metrics) for collected fields and opt-out settings,
+including the upcoming 1.0.4.0 feature-usage charts.
+
 ```yaml
 updates:
   enabled: true

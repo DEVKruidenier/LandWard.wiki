@@ -25,7 +25,7 @@ Everything in the sidebar is also linked here.
 | [Installation](Installation) | [Claim Management](Claim-Management) |
 | [Configuration](Configuration) | [Commands](Commands) |
 | [Storage](Storage) | [Permissions](Permissions) |
-| [Integrations](Integrations) |  |
+| [Integrations](Integrations) | [Anonymous metrics](Metrics) |
 
 ## Requirements
 
