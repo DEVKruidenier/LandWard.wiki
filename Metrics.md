@@ -5,9 +5,9 @@ aggregated usage statistics. Standard charts include server/player counts,
 plugin/server/Java versions, operating system, architecture and country-level
 server location.
 
-## Feature-usage charts (upcoming 1.0.4.0)
+## Feature-usage charts (since 1.0.4.0)
 
-These additions are available in 1.0.4.0-beta1 development builds, not 1.0.3.0.
+These additions are included in LandWard 1.0.4.0 and newer.
 
 | Chart | Meaning |
 |---|---|

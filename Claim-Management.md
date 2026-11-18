@@ -60,7 +60,7 @@ confirmation. Server owners can change this in [Configuration](Configuration).
 
 ![Navigating the real LandWard chunk map.](images/playerclaims.gif)
 
-### Moving the map (upcoming 1.0.4.0, beta2)
+### Moving the map (since 1.0.4.0)
 
 Player maps, Safe Zone maps and selected player-land maps in ClaimAdmin have
 four controls in the bottom row: **Left (west)**, **Up (north)**, **Down (south)**

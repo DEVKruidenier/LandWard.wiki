@@ -26,6 +26,7 @@ Everything in the sidebar is also linked here.
 | [Configuration](Configuration) | [Commands](Commands) |
 | [Storage](Storage) | [Permissions](Permissions) |
 | [Integrations](Integrations) | [Anonymous metrics](Metrics) |
+| [Languages](Languages) |  |
 
 ## Requirements
 
