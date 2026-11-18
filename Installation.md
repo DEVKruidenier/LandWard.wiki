@@ -11,7 +11,7 @@ Supported servers: **Paper 26.2/26.3 and Spigot 26.2/26.3**, with Java 25.
 
 At startup, the LandWard banner shows the active storage type and the number of loaded claims. If the database cannot be reached, check the server log before changing any data files.
 
-## Folia development builds
+## Folia and CraftBukkit development builds
 
 **From 1.0.5.0-beta1 (development build, not a stable release):** the universal
 JAR includes Folia 26.3 scheduling support. Install on a separate test server
@@ -19,6 +19,11 @@ with Java 25. The stable 1.0.4.1 release does not support Folia. Scheduling is
 selected automatically; no extra scheduler configuration or runtime libraries
 are needed. Optional map, economy and other plugins need their own compatible
 Folia/Minecraft builds. Use `/claimadmin reload` for configuration changes.
+
+**From 1.0.5.0-beta2 (development build):** the same JAR also supports CraftBukkit
+26.3, including clickable chat links and actionbar notifications. No separate chat
+plugin is required. Install only matching third-party plugin builds; a Paper-only
+map plugin does not become CraftBukkit-compatible when LandWard is updated.
 
 ## Velocity proxy
 
