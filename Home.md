@@ -30,7 +30,7 @@ Everything in the sidebar is also linked here.
 
 ## Requirements
 
-- Paper or Spigot 26.2 or newer
+- Paper 26.2/26.3 or Spigot 26.2/26.3
 - Java 25 or newer
 
 **Tested proxy setup:** Velocity 4.3.1 build 45 with a Paper 26.2 backend and modern forwarding. LandWard is installed on the backend. See [Installation](Installation#velocity-proxy).
