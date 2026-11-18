@@ -1,8 +1,8 @@
 # Storage
 
-## Migration troubleshooting (upcoming 1.0.4.1)
+## Migration troubleshooting (since 1.0.4.1)
 
-Development build 1.0.4.1-beta1 fixes warp rotation precision when reading
+LandWard 1.0.4.1 fixes warp rotation precision when reading
 existing MySQL/MariaDB FLOAT columns. This prevents false target-verification
 failures with ordinary in-game yaw/pitch values. Existing rows and schemas are
 not rewritten; the full snapshot comparison remains exact.
