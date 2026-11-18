@@ -1,5 +1,25 @@
 # Storage
 
+## Migration troubleshooting (upcoming 1.0.4.1)
+
+Development build 1.0.4.1-beta1 fixes warp rotation precision when reading
+existing MySQL/MariaDB FLOAT columns. This prevents false target-verification
+failures with ordinary in-game yaw/pitch values. Existing rows and schemas are
+not rewritten; the full snapshot comparison remains exact.
+
+If an earlier import copied all records but failed verification, the corrected
+build can reuse that target only if every record still matches the active
+source. A different target is rejected without overwriting it. Do not clear the
+target merely because migration failed; inspect the diagnostic first.
+
+Failures identify the phase (reading/validating the source, connecting to or
+inspecting the target, writing/verifying the backup, importing, reading back,
+verifying, or activating). Verification diagnostics show source/target counts
+and the first differing record ID and field. Warp numeric mismatches show both
+values. Text fields are summarized without dumping names. SQL failures include
+SQLState/vendor codes; driver credential messages are not dumped. The log also
+states whether a backup was verified and which storage remains active.
+
 Since **1.0.3.0** stores per-land environmental settings and precise named warps
 in SQLite/MySQL and includes them in both live migration directions and version-4
 backups. Older backups remain readable. Do not downgrade a data directory that
