@@ -8,7 +8,7 @@ failures with ordinary in-game yaw/pitch values. Existing rows and schemas are
 not rewritten; the full snapshot comparison remains exact.
 
 If an earlier import copied all records but failed verification, the corrected
-build can reuse that target only if every record still matches the active
+version can reuse that target only if every record still matches the active
 source. A different target is rejected without overwriting it. Do not clear the
 target merely because migration failed; inspect the diagnostic first.
 
@@ -78,13 +78,16 @@ This moves all player lands, chunks, Safe Zones, members and settings from
    ```text
    /claimadmin reload
    ```
-4. Verify that the MySQL/MariaDB target is empty:
+4. Inspect the MySQL/MariaDB target:
 
    ```text
    /claimadmin storage status mysql
    ```
 
-   Continue only when it reports no LandWard data.
+   For a fresh migration, use an empty target. Since 1.0.4.1 you can also retry
+   against a previously imported copy: LandWard reuses it only after verifying
+   that every record exactly matches the active source. Matching counts alone
+   are not sufficient; do not clear the target merely because it contains data.
 5. Run the live migration:
 
    ```text
@@ -108,7 +111,8 @@ Use this when moving back to the local `plugins/LandWard/landward.db` file.
    /claimadmin storage status sqlite
    ```
 
-   It must be empty before migration.
+   Use an empty target, or (since 1.0.4.1) a previously imported copy that still
+   exactly matches the active source. LandWard verifies the full contents.
 3. Run the live migration:
 
    ```text
@@ -118,7 +122,8 @@ Use this when moving back to the local `plugins/LandWard/landward.db` file.
 
 ## If the target is not empty
 
-LandWard refuses to overwrite existing LandWard data. Inspect the target first:
+LandWard refuses to overwrite different existing LandWard data. Since 1.0.4.1,
+an exactly matching copy can be reused without rewriting it. Inspect the target first:
 
 ```text
 /claimadmin storage status mysql
