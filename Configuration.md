@@ -119,6 +119,10 @@ when the configuration is reloaded or changed through ClaimAdmin.
 
 ## Integrations and updates
 
+Upcoming 1.0.4.0-beta2 adds `claims.map-navigation-limit: 30` for the maximum
+chunk-map center offset per X/Z direction. 0 disables movement; values are
+clamped to 0–1024. See [Moving the map](Claim-Management#moving-the-map-upcoming-1040-beta2).
+
 The remaining sections configure optional integrations, metrics and release
 checks. Turning on a setting does not install another plugin; LandWard simply
 uses that integration when the other plugin is installed.

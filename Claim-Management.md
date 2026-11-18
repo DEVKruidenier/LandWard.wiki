@@ -7,7 +7,7 @@ nine access controls keep their ordering in their own submenu.
 
 LandWard is intentionally built around the Minecraft inventory GUI. There are no golden shovels, selection wands or claim-shop steps.
 
-Menus use a compact layout with gray glass in unused slots. Settings follow the fixed order described below. Back navigation is at the bottom-left; the close button is at the bottom-right. The chunk map keeps the compass at slot 22 and uses its bottom-left arrow to return.
+Menus use a compact layout with gray glass in unused slots. Settings follow the fixed order described below. Back navigation is at the bottom-left; the close button is at the bottom-right. The ordinary chunk map initially places the current-chunk compass at slot 22 and uses its bottom-left arrow to return.
 
 The bottom row contains navigation, including on chunk maps. Settings menus also place member management and player-land renaming in the center of that row, between back and close. The player and admin main menus put their hopper delete button in the bottom center; a barrier closes the menu. Lists remember your page when returning from management and move back to the last valid page if the final entry is removed.
 
@@ -59,6 +59,31 @@ claim a chunk next to one you already own. Unclaiming always asks for
 confirmation. Server owners can change this in [Configuration](Configuration).
 
 ![Navigating the real LandWard chunk map.](images/playerclaims.gif)
+
+### Moving the map (upcoming 1.0.4.0, beta2)
+
+Player maps, Safe Zone maps and selected player-land maps in ClaimAdmin have
+four controls in the bottom row: **Left (west)**, **Up (north)**, **Down (south)**
+and **Right (east)**. They move the view one chunk per click without moving or
+teleporting you. The center information item shows the X/Z offset from where
+you opened the map. Up/down change Z, not the world's vertical Y coordinate.
+The bottom row contains no chunks: unused slots have silent, non-clickable black
+glass panes, distinct from gray unclaimed chunks. Available movement controls
+use cyan panes; the actual chunk grid remains in the five rows above.
+
+By default the center can move 30 chunks in each direction from its fixed
+opening position. Set `claims.map-navigation-limit` to adjust this (0 disables
+movement; supported range 0–1024). The visible 9-by-5 grid extends another four
+chunks along X and two along Z around the center. At the movement limit the
+corresponding control is disabled. Closing and reopening the map starts a new
+view from your current chunk, or the selected player land for a remote admin map.
+
+Claiming, unclaiming and cancelling confirmation preserve the current view.
+Clicks apply to the displayed chunk and world, with the normal ownership,
+payment, adjacency, claim-limit and protection checks. Administrators retain
+their existing moderation privileges. The compass only appears if your actual
+chunk is visible; it never marks a remote center as your location. No chunk
+generation or player teleport is needed to move this inventory view.
 
 ## Owner controls
 
