@@ -33,8 +33,6 @@ Everything in the sidebar is also linked here.
 - Paper 26.2/26.3, Spigot 26.2/26.3, CraftBukkit 26.3 and Folia 26.3
 - Java 25 or newer
 
-**Tested proxy setup:** Velocity 4.3.1 build 45 with a Paper 26.2 backend and modern forwarding. LandWard is installed on the backend. See [Installation](Installation#velocity-proxy).
-
 ## Project
 
 - [Source code, releases and issues](https://github.com/DEVKruidenier/LandWard)

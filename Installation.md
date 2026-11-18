@@ -22,15 +22,6 @@ When switching server software, back up the worlds and LandWard data and preserv
 world UUIDs so existing claims stay associated with their worlds. Plugin support
 does not automatically convert a different world-storage layout.
 
-## Velocity proxy
-
-Tested combination: **Velocity 4.3.1 build 45**, **Paper 26.2 backend**, modern
-player-information forwarding. A player test confirmed this setup works.
-Install LandWard only on the Paper backend, not in the proxy's `plugins/` folder.
-Configure matching modern forwarding on Velocity and Paper; see the
-[Velocity forwarding guide](https://docs.papermc.io/velocity/player-information-forwarding/).
-This confirms the tested combination, not every Velocity or backend version.
-
 ## Choosing a download
 
 Since 1.0.2.1, GitHub, Modrinth and Hangar distribute the same compact universal
