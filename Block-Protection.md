@@ -1,15 +1,18 @@
 # Personal Block Protection
 
-**Development preview: 1.0.6.0-beta1.** This feature is not part of stable 1.0.5.0.
+**Development preview: 1.0.6.0-beta2.** This feature is not part of stable 1.0.5.0.
 No additional protection plugin, command, sign or special item is required.
 
 ## Protecting a block
 
 Open your land menu, choose **Block Protection → Protect Block**, then right-click
 an eligible block inside that land. Sneak and left-click to cancel. Selection
-expires after 60 seconds and is cleared on logout and configuration reload.
+expires after 60 seconds and is cleared on logout and configuration reload. An
+invalid block attempt also ends selection, so ordinary block placement is not
+intercepted afterwards.
 
-Choose **Private** to create a personal lock. **Shared** first creates a private
+Choose **Private** to create a personal lock and close the menu after a successful
+save. **Shared** first creates a private
 lock and then lets you grant access to selected members. Each member's head shows
 their current access. An empty sharing list is private. You can manage existing
 locks through **My Protected Blocks** without travelling to each block.
@@ -22,15 +25,19 @@ worlds to guess block ownership.
 
 ## Supported blocks and access
 
-- Normal and trapped chests, including double chests.
+- Normal, trapped and copper chests, including double chests and all oxidized/waxed copper variants.
 - Barrels and shulker boxes, including colored variants.
 - Doors, trapdoors and fence gates supported by the server's material tags.
+- Levers and buttons, including the server's supported button variants.
 
 A double chest and a two-part door each have one logical lock. Access through
-either half uses the same record. Remove the lock before breaking a protected
-block or joining another chest to it. This also prevents breaking one half from
-silently exposing the remaining half. A double chest counts as one lock toward
-the configured limit.
+either half uses the same record. The personal owner can expand their own single
+chest into a double chest; its identity, owner and shared access are retained.
+A separate adjacent chest is also allowed. Only the personal owner may break
+protected storage directly, subject to ordinary building rights. Breaking one
+half keeps the remaining half protected with the same access; breaking the last
+half removes its lock automatically. Other players must use the authorized lock
+management flow. A double chest counts as one lock toward the configured limit.
 
 The lock owner and explicitly shared eligible members may use a block only when
 ordinary land rights and other applicable protections also permit it. Sharing
@@ -80,15 +87,42 @@ operations preserve blocks and contents.
 
 ## Automation and physical changes
 
-Automation has no trustworthy player identity. Transfers into or out of protected
-storage are therefore blocked, including hopper minecarts. Unrelated hoppers
-continue working. Pistons, relevant dispenser actions, explosions, fire, fluid
-replacement and entity block changes cannot move or destroy a locked unit.
-Supporting blocks beneath protected doors are protected from destruction too.
+Hopper ownership is recorded when a land owner or member places the hopper.
+**A hopper owned by the same player as the protected chest can transfer its
+items.** The placing UUID must be known; access to a hopper or proximity to a
+chest is not proof of ownership. Place older, unrecorded hoppers again to establish
+that ownership. Hopper minecarts and foreign/unknown hoppers cannot extract from
+private storage.
+
+Connected hoppers with that same recorded owner form a protected automation
+extension. Their inventories cannot be opened or broken by unauthorized players,
+and foreign hoppers cannot drain them. Ordinary hopper networks away from private
+storage keep their normal land behavior. The hopper owner may move their own
+hopper; redstone can still pause hoppers normally. Ownership is not inferred for
+other players' hoppers, even if they sit immediately below a private chest.
+
+Output containers must also be protected by the same owner, so a public output
+chest cannot become a route around private access. Shared players may use the
+hopper inventory only if **every** protected source connected to that network
+allows them; normal container permissions remain authoritative. This prevents a
+shared chest from exposing another, unshared chest through a common hopper.
+Land-owner and administrator bypass follow those same source protection rules.
+These derived hopper protections need no extra GUI lock and do not consume extra
+personal-lock quota. Removing the originating storage locks restores ordinary
+hopper permissions. The cached topology uses stored coordinates, not world scans
+or per-transfer database queries.
+
+Pistons, relevant dispenser actions, explosions, fire, fluid replacement and
+entity block changes cannot move or destroy a locked unit. Supporting blocks
+beneath protected doors and backing blocks for protected controls are protected
+from destruction too. Unattributed entity interactions cannot press a protected
+wooden button. Protecting a lever/button controls who may operate it; it does not
+automatically make its entire redstone circuit private.
 
 Locked access blocks reject unattributed redstone, including power originating
 from buttons, levers, pressure plates and observers. Authorized players operate
-wooden access blocks normally; permitted right-clicks operate locked iron doors
+wooden/copper access blocks normally, with door halves kept synchronized;
+permitted right-clicks operate locked iron doors
 directly. Existing event cancellations remain authoritative. This is access
 control, not automatic closing after every use: players must close doors they open.
 

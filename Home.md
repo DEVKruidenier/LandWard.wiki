@@ -45,5 +45,5 @@ Everything in the sidebar is also linked here.
 
 ## Development preview
 
-The unreleased **1.0.6.0-beta1** introduces optional
+The unreleased **1.0.6.0-beta2** introduces optional
 [Personal Block Protection](Block-Protection). Stable 1.0.5.0 does not include it.
