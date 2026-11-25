@@ -142,3 +142,9 @@ LandWard first creates a backup, then clears only its own tables. It never delet
 ---
 
 Next: [Configuration](Configuration) · [Installation](Installation)
+
+## Personal block protection preview
+
+The unreleased **1.0.6.0-beta1** adds optional personal block locks. See
+[Personal Block Protection](Block-Protection) for the GUI workflow, permissions,
+configuration opt-in, lifecycle cleanup and migration/backup behavior.

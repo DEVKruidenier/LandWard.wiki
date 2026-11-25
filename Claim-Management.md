@@ -164,3 +164,9 @@ Players receive a concise localized notice when entering a claimed area. Protect
 ---
 
 Next: [Commands](Commands) · [Permissions](Permissions)
+
+## Personal block protection preview
+
+The unreleased **1.0.6.0-beta1** adds optional personal block locks. See
+[Personal Block Protection](Block-Protection) for the GUI workflow, permissions,
+configuration opt-in, lifecycle cleanup and migration/backup behavior.
