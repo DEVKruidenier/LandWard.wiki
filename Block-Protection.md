@@ -18,12 +18,30 @@ lock and then lets you grant access to selected members. Each member's head show
 their current access. An empty sharing list is private. You can manage existing
 locks through **My Protected Blocks** without travelling to each block.
 
+The **Block Protection** menu groups block selection and lock management.
+The clip walks through its buttons and opens **My Protected Blocks**.
+
 ![Exploring Block Protection and opening My Protected Blocks.](images/gui-showcase/1.0.6.0-beta9/landward-block-protection-menu.gif)
 
-[Start block selection](images/gui-showcase/1.0.6.0-beta9/landward-protect-block-selection.gif) ·
-[Review your protected blocks](images/gui-showcase/1.0.6.0-beta9/landward-my-protected-blocks.gif) ·
-[Open a block's settings](images/gui-showcase/1.0.6.0-beta9/landward-block-protection-settings.gif) ·
-[Open Shared access](images/gui-showcase/1.0.6.0-beta9/landward-shared-access.gif)
+**Protect Block** closes the menu and shows a chat prompt to right-click an
+eligible block. The clip ends while selection mode is active.
+
+![Starting block selection and reading the chat prompt.](images/gui-showcase/1.0.6.0-beta9/landward-protect-block-selection.gif)
+
+**My Protected Blocks** lists your locks. The clip highlights the doors,
+copper chest and shulker box, then opens the chest's settings.
+
+![Reviewing the entries in My Protected Blocks.](images/gui-showcase/1.0.6.0-beta9/landward-my-protected-blocks.gif)
+
+The chest's **Block Protection** settings show private access, sharing and
+removal. The clip opens **Shared**.
+
+![Exploring the access and removal controls for a protected chest.](images/gui-showcase/1.0.6.0-beta9/landward-block-protection-settings.gif)
+
+**Shared** lists eligible land members. This test land has none, so the clip
+shows the empty screen and returns to the block's settings.
+
+![Opening and leaving the empty Shared access screen.](images/gui-showcase/1.0.6.0-beta9/landward-shared-access.gif)
 
 Members can protect blocks that LandWard recorded them placing. For older blocks
 without a recorded placer, only the current land owner can create the first lock.
@@ -59,10 +77,20 @@ filter by owner. The land owner may remove a problematic lock after confirming
 that normal land access will be restored. This does not change its personal
 owner or silently edit another member's sharing list.
 
+Hover over an entry in **Manage All Protections** to see the block type,
+owner and current access. The clip then opens the owner filter.
+
 ![Exploring protected blocks and opening the owner filter.](images/gui-showcase/1.0.6.0-beta9/landward-manage-all-protections.gif)
 
-[Filter by owner](images/gui-showcase/1.0.6.0-beta9/landward-protection-owner-filter.gif) ·
-[Open and cancel removal](images/gui-showcase/1.0.6.0-beta9/landward-remove-protection-confirmation.gif)
+In **Filter by owner**, choose a player's head to show only their protected
+blocks.
+
+![Filtering the protected-block list by owner.](images/gui-showcase/1.0.6.0-beta9/landward-protection-owner-filter.gif)
+
+**Remove Protection** opens a confirmation screen. The clip hovers over
+**Confirm**, then chooses **Cancel** to leave the protection in place.
+
+![Reviewing and cancelling the block-protection removal prompt.](images/gui-showcase/1.0.6.0-beta9/landward-remove-protection-confirmation.gif)
 
 `land-owner-bypass: false` prevents the land owner from directly opening another
 member's private storage. Administrative record management and direct access use

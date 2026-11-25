@@ -45,6 +45,9 @@ the current location without applying an operator's personal protection bypass.
 The clips on this page were recorded in Minecraft on LandWard 1.0.6.0-beta9.
 Personal block protection shown in the land menu is a development preview.
 
+Once your land exists, `/claim` opens its main menu. The clip walks through
+the available buttons and opens **Land settings**.
+
 ![Exploring the land menu and opening Land settings after creating a land.](images/gui-showcase/1.0.6.0-beta9/landward-main-menu.gif)
 
 ## Understanding the chunk map
@@ -60,6 +63,9 @@ Personal block protection shown in the land menu is a development preview.
 The tooltip shows the chunk coordinates and owner. By default, you can only
 claim a chunk next to one you already own. Unclaiming always asks for
 confirmation. Server owners can change this in [Configuration](Configuration).
+
+The clip compares chunk tooltips and pans north, east, south and west to
+return to the starting view.
 
 ![Moving the chunk map in all four directions.](images/gui-showcase/1.0.6.0-beta9/landward-chunk-map.gif)
 
@@ -120,10 +126,20 @@ Doors, interaction blocks, mob rules and PvP between members are land-wide
 protection rules. They apply to every trusted member of that land. The world's
 own PvP setting always remains the upper limit.
 
+**Land settings** groups member access and land-wide environment rules into
+two screens. The clip opens **Access and members**.
+
+![Land settings categories for access and environment.](images/gui-showcase/1.0.6.0-beta9/landward-land-settings.gif)
+
+**Access and members** shows the land's rules along the top row. The player-head
+button opens the **Members** list.
+
 ![Exploring access rules and opening the Members list.](images/gui-showcase/1.0.6.0-beta9/landward-access-members.gif)
 
-[Land settings categories](images/gui-showcase/1.0.6.0-beta9/landward-land-settings.gif) ·
-[Members list](images/gui-showcase/1.0.6.0-beta9/landward-member-management.gif)
+**Members** lists the people who have been added to the land. This test land
+has no members, so the clip shows the empty list and the Back button.
+
+![An empty Members list with its navigation controls.](images/gui-showcase/1.0.6.0-beta9/landward-member-management.gif)
 
 ## Administration and Safe Zones
 
@@ -135,13 +151,28 @@ and **Remove claim**. Opening the map shows the selected land without moving
 you. Only **Teleport to claim** teleports you. The compass marks your actual
 chunk when it is visible; a remotely viewed map center is not your location.
 
+**Administration** is the starting point for player claims, Safe Zones and
+world settings. The clip explores the buttons and opens **Active worlds**.
+
+![The Administration menu and its navigation buttons.](images/gui-showcase/1.0.6.0-beta9/landward-admin-main-menu.gif)
+
+In **Player claims**, hover over a land to see its owner and chunk count.
+Select the land to open its management menu.
+
 ![Opening a player claim from the ClaimAdmin list.](images/gui-showcase/1.0.6.0-beta9/landward-player-claims-page-1.gif)
 
-[Administration menu](images/gui-showcase/1.0.6.0-beta9/landward-admin-main-menu.gif) ·
-[Selected player claim controls](images/gui-showcase/1.0.6.0-beta9/landward-admin-player-claim.gif) ·
-[Safe Zone map](images/gui-showcase/1.0.6.0-beta9/landward-safe-zone-map.gif)
+The **Player claim** menu groups the controls for that land, including its
+settings, map and warps. The red removal tooltip explains the confirmation.
 
-The **Active worlds** screen lets administrators enable or disable LandWard per world.
+![The controls for a selected player claim.](images/gui-showcase/1.0.6.0-beta9/landward-admin-player-claim.gif)
+
+The **Safe Zone map** shows server-owned chunks in purple. The direction
+buttons move the map view while you stay in place.
+
+![Navigating the Safe Zone map.](images/gui-showcase/1.0.6.0-beta9/landward-safe-zone-map.gif)
+
+The **Active worlds** screen lets administrators enable or disable LandWard per
+world. The clip shows the tooltips for enabled and disabled worlds.
 
 ![Reviewing which worlds have LandWard enabled.](images/gui-showcase/1.0.6.0-beta9/landward-active-worlds.gif)
 
@@ -160,6 +191,9 @@ Entity interactions do not override the separate PvP or mob-killing switches.
 Safe Zone members start with the configured member-right defaults described in
 [Configuration](Configuration). Administrators can customise build, container and protected-entity
 access for each member separately.
+
+The **Admin claim settings** clip shows the public access rules and the
+buttons for managing trusted Safe Zone members.
 
 ![Exploring the controls for public Safe Zone access in Admin claim settings.](images/gui-showcase/1.0.6.0-beta9/landward-admin-settings.gif)
 

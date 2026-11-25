@@ -11,9 +11,15 @@ these settings for a selected player land or for the Safe Zone in `/claimadmin`.
 The owner or an authorized administrator may change them. Member access remains
 in the separate **Access and members** menu, with its existing nine controls.
 
+The player-land clip walks through the rule icons and shows whether each
+effect is allowed or denied.
+
 ![Exploring the Environment and damage controls for a player land.](images/gui-showcase/1.0.6.0-beta9/landward-land-environment.gif)
 
-[Safe Zone environment controls](images/gui-showcase/1.0.6.0-beta9/landward-safe-zone-environment.gif)
+Administrators can open **Environment and damage** for the Safe Zone from
+`/claimadmin`. The clip shows the public area's own rule values.
+
+![Reviewing the Safe Zone environment and damage rules.](images/gui-showcase/1.0.6.0-beta9/landward-safe-zone-environment.gif)
 
 Every environmental rule belongs to the whole land. Player damage settings apply
 equally to owners, members and visitors; they are not individual member rights.
@@ -73,6 +79,9 @@ from the Member lands overview. Visitors cannot use them. Administrators with
 `landward.admin` can access the selected land's warp list through `/claimadmin`.
 Administrators may travel there but do not manage an owner's named destinations.
 Safe Zones have environmental settings but do not have player-land warps.
+
+The **Land warps** clip shows three saved destinations. Hover over a warp to
+see its name and location before selecting it.
 
 ![Reviewing destinations and controls in the Land warps menu.](images/gui-showcase/1.0.6.0-beta9/landward-land-warps.gif)
 
