@@ -1,6 +1,6 @@
 # Personal Block Protection
 
-**Development preview: 1.0.6.0-beta2.** This feature is not part of stable 1.0.5.0.
+This guide applies to LandWard builds that include **Block Protection**.
 No additional protection plugin, command, sign or special item is required.
 
 ## Protecting a block
@@ -58,11 +58,12 @@ worlds to guess block ownership.
 A double chest and a two-part door each have one logical lock. Access through
 either half uses the same record. The personal owner can expand their own single
 chest into a double chest; its identity, owner and shared access are retained.
-A separate adjacent chest is also allowed. Only the personal owner may break
-protected storage directly, subject to ordinary building rights. Breaking one
-half keeps the remaining half protected with the same access; breaking the last
-half removes its lock automatically. Other players must use the authorized lock
-management flow. A double chest counts as one lock toward the configured limit.
+A separate adjacent chest is also allowed. Personal owners can break blocks they
+locked when they have ordinary building rights. Breaking either half of a door
+removes the complete door and its lock. For a double chest, the surviving half
+keeps the same protection and sharing. Breaking the last half removes its lock.
+Other players must use the authorized lock-management flow. A double chest
+counts as one lock toward the configured limit.
 
 The lock owner and explicitly shared eligible members may use a block only when
 ordinary land rights and other applicable protections also permit it. Sharing
@@ -161,10 +162,10 @@ automatically make its entire redstone circuit private.
 
 Locked access blocks reject unattributed redstone, including power originating
 from buttons, levers, pressure plates and observers. Authorized players operate
-wooden/copper access blocks normally, with door halves kept synchronized;
-permitted right-clicks operate locked iron doors
-directly. Existing event cancellations remain authoritative. This is access
-control, not automatic closing after every use: players must close doors they open.
+wooden and copper doors directly, with both halves moving together. A nearby
+protected lever can operate an iron door when the blocks share an owner and
+player land, the player can use both blocks, and the lever is adjacent to the door
+or reaches it through its supporting block. Existing event cancellations still apply.
 
 Block changes observed while protection is disabled invalidate destroyed/replaced
 records without denying the underlying change. Chunk loading checks known
@@ -225,3 +226,5 @@ enabled, LandWard keeps configured claim worlds temporarily read-only instead of
 disabling protection and exposing unverifiable blocks. The console explains the
 error. Repair storage and restart to return to normal operation. This emergency
 state is distinct from intentionally setting `enabled: false`.
+
+See also [FAQ: Personal Block Protection](FAQ-and-Troubleshooting#personal-block-protection).

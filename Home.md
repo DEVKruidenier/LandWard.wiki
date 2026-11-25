@@ -12,13 +12,13 @@ LandWard is an open-source Paper, Purpur, Bukkit, Folia and Spigot plugin for su
 
 ## Start here
 
+**Need help?** Start with [FAQ & Troubleshooting](FAQ-and-Troubleshooting).
+
 1. [Install LandWard](Installation) on a supported server.
 2. Follow the [Claim Management guide](Claim-Management) for the player flow.
 3. Review [Configuration](Configuration) before opening your server.
 
 ## Wiki pages
-
-Everything in the sidebar is also linked here.
 
 | Getting started | Running LandWard |
 | --- | --- |
@@ -26,7 +26,7 @@ Everything in the sidebar is also linked here.
 | [Configuration](Configuration) | [Commands](Commands) |
 | [Storage](Storage) | [Permissions](Permissions) |
 | [Integrations](Integrations) | [Anonymous metrics](Metrics) |
-| [Languages](Languages) |  |
+| [Languages](Languages) | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
 ## Requirements
 
@@ -35,15 +35,10 @@ Everything in the sidebar is also linked here.
 - Bukkit (CraftBukkit) 26.2 / 26.3
 - Folia 26.2 / 26.3
 - Spigot 26.2 / 26.3
+- Java 25 or newer
 
 **Velocity compatibility:** LandWard runs on a supported backend server behind Velocity. Install LandWard in the backend server's `plugins/` folder.
-- Java 25 or newer
 
 ## Project
 
 - [Source code, releases and issues](https://github.com/DEVKruidenier/LandWard)
-
-## Development preview
-
-The unreleased **1.0.6.0-beta2** introduces optional
-[Personal Block Protection](Block-Protection). Stable 1.0.5.0 does not include it.

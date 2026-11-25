@@ -43,10 +43,4 @@ Owners always retain full control. Members can be added or removed from the memb
 
 ---
 
-Next: [Claim Management](Claim-Management) · [Commands](Commands)
-
-## Personal block protection preview
-
-The unreleased **1.0.6.0-beta1** adds optional personal block locks. See
-[Personal Block Protection](Block-Protection) for the GUI workflow, permissions,
-configuration opt-in, lifecycle cleanup and migration/backup behavior.
+Next: [Claim Management](Claim-Management) · [Commands](Commands) · [FAQ: Members and permissions](FAQ-and-Troubleshooting#members-and-permissions)

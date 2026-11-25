@@ -66,4 +66,4 @@ an update through a command.
 
 ---
 
-Next: [Configuration](Configuration) · [Claim Management](Claim-Management)
+Next: [Configuration](Configuration) · [Claim Management](Claim-Management) · [FAQ: Installation and startup](FAQ-and-Troubleshooting#installation-and-startup)

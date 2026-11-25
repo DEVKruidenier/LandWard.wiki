@@ -20,7 +20,7 @@ values. Text fields are summarized without dumping names. SQL failures include
 SQLState/vendor codes; driver credential messages are not dumped. The log also
 states whether a backup was verified and which storage remains active.
 
-Since **1.0.3.0** stores per-land environmental settings and precise named warps
+Since **1.0.3.0**, LandWard stores per-land environmental settings and precise named warps
 in SQLite/MySQL and includes them in both live migration directions and version-4
 backups. Older backups remain readable. Do not downgrade a data directory that
 has been used with a newer schema without restoring its matching backup. See
@@ -28,7 +28,7 @@ has been used with a newer schema without restoring its matching backup. See
 
 LandWard uses SQLite by default. Use MySQL/MariaDB when you want a separate database server.
 
-> **Before you begin:** migration requires `landward.dbadmin` (operators have it by default). Players may stay online; LandWard briefly pauses claim changes during the migration. LandWard creates and checks its own migration backup automatically.
+> **Before you begin:** in-game migration requires both `landward.admin` and `landward.dbadmin` (operators have both by default). Players may stay online; LandWard briefly pauses claim changes during the migration. LandWard creates and checks its own migration backup automatically.
 
 ## SQLite
 
@@ -141,10 +141,4 @@ LandWard first creates a backup, then clears only its own tables. It never delet
 
 ---
 
-Next: [Configuration](Configuration) · [Installation](Installation)
-
-## Personal block protection preview
-
-The unreleased **1.0.6.0-beta1** adds optional personal block locks. See
-[Personal Block Protection](Block-Protection) for the GUI workflow, permissions,
-configuration opt-in, lifecycle cleanup and migration/backup behavior.
+Next: [Configuration](Configuration) · [Installation](Installation) · [FAQ: Database and persistence](FAQ-and-Troubleshooting#database-and-persistence)

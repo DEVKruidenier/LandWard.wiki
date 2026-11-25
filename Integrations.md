@@ -166,4 +166,4 @@ integrations:
 
 ---
 
-Next: [Configuration](Configuration)
+Next: [Configuration](Configuration) · [FAQ: Integrations](FAQ-and-Troubleshooting#integrations)
