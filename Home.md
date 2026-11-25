@@ -27,6 +27,7 @@ LandWard is an open-source Paper, Purpur, Bukkit, Folia and Spigot plugin for su
 | [Storage](Storage) | [Permissions](Permissions) |
 | [Integrations](Integrations) | [Anonymous metrics](Metrics) |
 | [Languages](Languages) | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
+|  | [Personal Block Protection](Block-Protection) |
 
 ## Requirements
 
