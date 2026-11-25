@@ -42,7 +42,10 @@ the current location without applying an operator's personal protection bypass.
 3. Enter a name in the native anvil window and click the output slot.
 4. Open **Chunk map**. The compass marks your current chunk; click an available grey chunk next to your land to claim it.
 
-![Creating a LandWard land in the real Minecraft GUI.](images/claim.gif)
+The clips on this page were recorded in Minecraft on LandWard 1.0.6.0-beta9.
+Personal block protection shown in the land menu is a development preview.
+
+![Exploring the land menu and opening Land settings after creating a land.](images/gui-showcase/1.0.6.0-beta9/landward-main-menu.gif)
 
 ## Understanding the chunk map
 
@@ -58,7 +61,7 @@ The tooltip shows the chunk coordinates and owner. By default, you can only
 claim a chunk next to one you already own. Unclaiming always asks for
 confirmation. Server owners can change this in [Configuration](Configuration).
 
-![Navigating the real LandWard chunk map.](images/playerclaims.gif)
+![Moving the chunk map in all four directions.](images/gui-showcase/1.0.6.0-beta9/landward-chunk-map.gif)
 
 ### Moving the map (since 1.0.4.0)
 
@@ -117,7 +120,10 @@ Doors, interaction blocks, mob rules and PvP between members are land-wide
 protection rules. They apply to every trusted member of that land. The world's
 own PvP setting always remains the upper limit.
 
-![Configuring member defaults and individual member rights in the real Minecraft GUI.](images/claimsettings-v2.gif)
+![Exploring access rules and opening the Members list.](images/gui-showcase/1.0.6.0-beta9/landward-access-members.gif)
+
+[Land settings categories](images/gui-showcase/1.0.6.0-beta9/landward-land-settings.gif) ·
+[Members list](images/gui-showcase/1.0.6.0-beta9/landward-member-management.gif)
 
 ## Administration and Safe Zones
 
@@ -129,11 +135,15 @@ and **Remove claim**. Opening the map shows the selected land without moving
 you. Only **Teleport to claim** teleports you. The compass marks your actual
 chunk when it is visible; a remotely viewed map center is not your location.
 
-![Managing player claims from ClaimAdmin.](images/admin-playerclaims.gif)
+![Opening a player claim from the ClaimAdmin list.](images/gui-showcase/1.0.6.0-beta9/landward-player-claims-page-1.gif)
+
+[Administration menu](images/gui-showcase/1.0.6.0-beta9/landward-admin-main-menu.gif) ·
+[Selected player claim controls](images/gui-showcase/1.0.6.0-beta9/landward-admin-player-claim.gif) ·
+[Safe Zone map](images/gui-showcase/1.0.6.0-beta9/landward-safe-zone-map.gif)
 
 The **Active worlds** screen lets administrators enable or disable LandWard per world.
 
-![Real Minecraft capture of the Active worlds screen.](images/worldsettings.gif)
+![Reviewing which worlds have LandWard enabled.](images/gui-showcase/1.0.6.0-beta9/landward-active-worlds.gif)
 
 Safe Zone settings control public PvP, mob rules, building, entity interactions,
 containers, doors and signs. Public building and entity interactions are disabled
@@ -151,7 +161,7 @@ Safe Zone members start with the configured member-right defaults described in
 [Configuration](Configuration). Administrators can customise build, container and protected-entity
 access for each member separately.
 
-![Real Minecraft capture of ClaimAdmin settings.](images/claimadminsettings-v2.gif)
+![Exploring the controls for public Safe Zone access in Admin claim settings.](images/gui-showcase/1.0.6.0-beta9/landward-admin-settings.gif)
 
 ## Members who own a land too
 

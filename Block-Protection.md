@@ -2,6 +2,7 @@
 
 **Development preview: 1.0.6.0-beta2.** This feature is not part of stable 1.0.5.0.
 No additional protection plugin, command, sign or special item is required.
+The GIFs below were recorded on LandWard 1.0.6.0-beta9.
 
 ## Protecting a block
 
@@ -16,6 +17,13 @@ save. **Shared** first creates a private
 lock and then lets you grant access to selected members. Each member's head shows
 their current access. An empty sharing list is private. You can manage existing
 locks through **My Protected Blocks** without travelling to each block.
+
+![Exploring Block Protection and opening My Protected Blocks.](images/gui-showcase/1.0.6.0-beta9/landward-block-protection-menu.gif)
+
+[Start block selection](images/gui-showcase/1.0.6.0-beta9/landward-protect-block-selection.gif) ·
+[Review your protected blocks](images/gui-showcase/1.0.6.0-beta9/landward-my-protected-blocks.gif) ·
+[Open a block's settings](images/gui-showcase/1.0.6.0-beta9/landward-block-protection-settings.gif) ·
+[Open Shared access](images/gui-showcase/1.0.6.0-beta9/landward-shared-access.gif)
 
 Members can protect blocks that LandWard recorded them placing. For older blocks
 without a recorded placer, only the current land owner can create the first lock.
@@ -50,6 +58,11 @@ uses UUIDs, so a username change does not change the owner.
 filter by owner. The land owner may remove a problematic lock after confirming
 that normal land access will be restored. This does not change its personal
 owner or silently edit another member's sharing list.
+
+![Exploring protected blocks and opening the owner filter.](images/gui-showcase/1.0.6.0-beta9/landward-manage-all-protections.gif)
+
+[Filter by owner](images/gui-showcase/1.0.6.0-beta9/landward-protection-owner-filter.gif) ·
+[Open and cancel removal](images/gui-showcase/1.0.6.0-beta9/landward-remove-protection-confirmation.gif)
 
 `land-owner-bypass: false` prevents the land owner from directly opening another
 member's private storage. Administrative record management and direct access use

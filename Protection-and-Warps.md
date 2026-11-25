@@ -1,6 +1,7 @@
 # Protection settings and named warps
 
 These features are available from **LandWard 1.0.3.0**.
+The GIFs below were recorded on LandWard 1.0.6.0-beta9.
 
 ## Environment settings
 
@@ -9,6 +10,10 @@ button directly in the land's main menu. Administrators can open
 these settings for a selected player land or for the Safe Zone in `/claimadmin`.
 The owner or an authorized administrator may change them. Member access remains
 in the separate **Access and members** menu, with its existing nine controls.
+
+![Exploring the Environment and damage controls for a player land.](images/gui-showcase/1.0.6.0-beta9/landward-land-environment.gif)
+
+[Safe Zone environment controls](images/gui-showcase/1.0.6.0-beta9/landward-safe-zone-environment.gif)
 
 Every environmental rule belongs to the whole land. Player damage settings apply
 equally to owners, members and visitors; they are not individual member rights.
@@ -68,6 +73,8 @@ from the Member lands overview. Visitors cannot use them. Administrators with
 `landward.admin` can access the selected land's warp list through `/claimadmin`.
 Administrators may travel there but do not manage an owner's named destinations.
 Safe Zones have environmental settings but do not have player-land warps.
+
+![Reviewing destinations and controls in the Land warps menu.](images/gui-showcase/1.0.6.0-beta9/landward-land-warps.gif)
 
 ### Limits
 
