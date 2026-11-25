@@ -2,7 +2,6 @@
 
 **Development preview: 1.0.6.0-beta2.** This feature is not part of stable 1.0.5.0.
 No additional protection plugin, command, sign or special item is required.
-The GIFs below were recorded on LandWard 1.0.6.0-beta9.
 
 ## Protecting a block
 

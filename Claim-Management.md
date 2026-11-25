@@ -42,9 +42,6 @@ the current location without applying an operator's personal protection bypass.
 3. Enter a name in the native anvil window and click the output slot.
 4. Open **Chunk map**. The compass marks your current chunk; click an available grey chunk next to your land to claim it.
 
-The clips on this page were recorded in Minecraft on LandWard 1.0.6.0-beta9.
-Personal block protection shown in the land menu is a development preview.
-
 Once your land exists, `/claim` opens its main menu. The clip walks through
 the available buttons and opens **Land settings**.
 

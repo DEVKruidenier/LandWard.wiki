@@ -1,7 +1,6 @@
 # Protection settings and named warps
 
 These features are available from **LandWard 1.0.3.0**.
-The GIFs below were recorded on LandWard 1.0.6.0-beta9.
 
 ## Environment settings
 
