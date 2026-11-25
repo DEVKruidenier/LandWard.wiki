@@ -135,3 +135,19 @@ When using an external lock plugin, disable LandWard's personal block protection
 to let that plugin operate independently. LandWard never un-cancels another
 plugin's event or grants bypass rights over WorldGuard, vanilla spawn protection
 or Essentials AntiBuild.
+
+### Recovering from storage failures
+
+Failed ownership writes are recorded in `block-protection-quarantine.txt`, so a
+restart does not discard their safety block. Do not delete this file to bypass a
+warning. Repair the storage problem first and verify the physical blocks and
+ownership. A confirmed administrative lock removal clears the corresponding
+failure entries after its database transaction commits; an observed, successfully
+saved replacement also clears its entries. Back up the full LandWard folder.
+
+If the failure journal itself cannot be verified, personal block access in player
+lands stays blocked. If storage cannot be loaded at startup while this feature is
+enabled, LandWard keeps configured claim worlds temporarily read-only instead of
+disabling protection and exposing unverifiable blocks. The console explains the
+error. Repair storage and restart to return to normal operation. This emergency
+state is distinct from intentionally setting `enabled: false`.
