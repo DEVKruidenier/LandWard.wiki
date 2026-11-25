@@ -1,6 +1,8 @@
 # Installation
 
-Supported servers: **Paper 26.2/26.3, Spigot 26.2/26.3, CraftBukkit 26.3 and Folia 26.3**, with Java 25.
+Supported servers: **Paper 26.2 / 26.3, Purpur 26.2 / 26.3, Bukkit (CraftBukkit) 26.2 / 26.3, Folia 26.2 / 26.3 and Spigot 26.2 / 26.3**, with Java 25.
+
+**Velocity compatibility:** LandWard runs on a supported backend server behind Velocity. Install LandWard in the backend server's `plugins/` folder.
 
 1. Download the latest `LandWard-<version>.jar` from [GitHub Releases](https://github.com/DEVKruidenier/LandWard/releases/latest) or Modrinth.
 2. Stop your server.

@@ -2,7 +2,7 @@
 
 # LandWard
 
-LandWard is an open-source Paper, Spigot, CraftBukkit and Folia plugin for survival servers that want claims to feel obvious: create a land, open the map, and click the adjacent chunk you want to protect.
+LandWard is an open-source Paper, Purpur, Bukkit, Folia and Spigot plugin for survival servers that want claims to feel obvious: create a land, open the map, and click the adjacent chunk you want to protect.
 
 | For players | For administrators |
 | --- | --- |
@@ -30,7 +30,9 @@ Everything in the sidebar is also linked here.
 
 ## Requirements
 
-- Paper 26.2/26.3, Spigot 26.2/26.3, CraftBukkit 26.3 and Folia 26.3
+- Paper 26.2 / 26.3, Purpur 26.2 / 26.3, Bukkit (CraftBukkit) 26.2 / 26.3, Folia 26.2 / 26.3 and Spigot 26.2 / 26.3
+
+**Velocity compatibility:** LandWard runs on a supported backend server behind Velocity. Install LandWard in the backend server's `plugins/` folder.
 - Java 25 or newer
 
 ## Project
