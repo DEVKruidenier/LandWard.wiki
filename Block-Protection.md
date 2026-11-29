@@ -70,6 +70,11 @@ ordinary land rights and other applicable protections also permit it. Sharing
 never grants container or interaction rights that the land denies. Lock ownership
 uses UUIDs, so a username change does not change the owner.
 
+For example, a member whose container right is revoked cannot open their own
+locked chest or a chest shared with them. The lock and sharing list remain saved.
+Restoring the container right makes authorized locks usable again immediately.
+The owner can still manage their lock while eligible to do so.
+
 ## Land-owner and administrator management
 
 **Manage All Protections** lists every lock in the selected player land and can

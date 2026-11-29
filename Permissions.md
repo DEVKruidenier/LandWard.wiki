@@ -39,7 +39,13 @@ When either prohibits PvP at your location, the menu cannot enable it, including
 for operators. Safe Zone administrators have the same
 per-member build, container and entity controls in ClaimAdmin.
 
-Owners always retain full control. Members can be added or removed from the members menu, may belong to multiple lands, and may still own their own separate land.
+Land owners retain ordinary land rights. A member's personal lock has its own
+access rules. The land owner can manage or remove locks if authorized, and
+`block-protection.land-owner-bypass` controls direct access to other members'
+private locks. Sharing a lock grants personal authorization only. The underlying
+container or door permission and external protection rules still apply.
+Members can belong to multiple lands and own their own land.
+See [Personal Block Protection](Block-Protection).
 
 ---
 

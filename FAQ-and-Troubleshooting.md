@@ -184,6 +184,16 @@ Check whether your installed version includes it and whether you're in a player 
 
 Shared access and ordinary land rights both apply. Check the block's Shared access list and the member's underlying container or interaction rights. The personal owner can break their protected block where they have build rights. Both halves and the lock are removed when breaking a two-part door. If one half of a double chest survives, it keeps the lock. See [Supported blocks and access](Block-Protection#supported-blocks-and-access).
 
+If you own or share a lock and lose the ordinary container or door right, ask
+the land owner to check **Access and members**. Restoring the right applies
+immediately. An administrator can also check WorldGuard, vanilla spawn protection
+and other plugins for an additional denial.
+
+### What happens when an administrator disables Block Protection?
+
+Normal land and server protection stays active. Personal locks and sharing
+remain saved for use when Block Protection is enabled again.
+
 ### Why does a hopper or a lever fail to operate a protected block?
 
 A hopper draining private storage needs a recorded placement owned by the same player. Replace an older unrecorded hopper as its actual owner to establish ownership. A protected lever can operate a nearby protected door in the same land if both blocks have the same owner and the player may operate both. The lever must sit next to the door or reach it through its supporting block. See the [Personal Block Protection guide](Block-Protection) for the access and automation rules.
