@@ -198,7 +198,7 @@ buttons for managing trusted Safe Zone members.
 
 A player may be a member of multiple other lands *and* own one separate land. `/claim` continues to show their create/owned-land flow while providing a read-only **Member lands** overview for lands that they do not own. It deliberately does not include the claim map or owner settings.
 
-If you already own a land, open `/claim` and choose the **Member lands** book in your own land's main menu (available from `1.0.6.1-beta2`). If you belong to one other land, its overview opens directly. If you belong to several, select the land from the list.
+If you already own a land, open `/claim` and choose the **Member lands** book in your own land's main menu (available from `1.0.6.1`). If you belong to one other land, its overview opens directly. If you belong to several, select the land from the list.
 
 ## Entry and protection feedback
 
