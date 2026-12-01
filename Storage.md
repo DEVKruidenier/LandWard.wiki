@@ -59,7 +59,13 @@ storage:
 ```
 
 LandWard creates its own tables automatically. Use a separate database for
-LandWard; do not let unrelated plugins use LandWard's tables.
+LandWard. Leave the database under the control of a single running LandWard
+instance, and stop any other writers before migrating. A server keeps its own
+snapshot of claims and does not reload another server's changes.
+
+From 1.0.6.2-beta1, `ssl: true` requires a TLS connection. Use a database server
+that supports TLS. This setting does not independently verify the server
+certificate or hostname.
 
 ## Migration: SQLite → MySQL / MariaDB
 
@@ -129,13 +135,16 @@ an exactly matching copy can be reused without rewriting it. Inspect the target 
 /claimadmin storage status mysql
 ```
 
-If the existing **LandWard tables only** are intentionally disposable, run this while no other players are online:
+Only clear the inactive migration target, and only if its LandWard data is
+intentionally disposable. Confirm the active backend at LandWard startup and run
+the following while no other players are online:
 
 ```text
 /claimadmin storage clear mysql confirm
 ```
 
 LandWard first creates a backup, then clears only its own tables. It never deletes a database, database user, server file or another plugin’s tables. Replace `mysql` with `sqlite` when preparing the local target.
+From 1.0.6.2-beta1, LandWard refuses to clear the active backend.
 
 > **Safety rule:** never manually change the storage type before a migration. If a migration fails, LandWard keeps the current storage unchanged.
 

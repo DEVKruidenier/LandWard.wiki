@@ -142,9 +142,10 @@ has no members, so the clip shows the empty list and the Back button.
 
 ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard. The map lets you add free chunks or remove individual chunks; removing the complete land requires confirmation. Safe Zones have their own map and can also be removed together after confirmation.
 
-**Since 1.0.2.1:** selecting a player land opens its full management menu:
-**Teleport to claim**, **Change owner**, **Statistics**, **Members**, **Claim map**
-and **Remove claim**. Opening the map shows the selected land without moving
+Selecting a player land opens its full management menu. It includes
+**Teleport to claim**, **Change owner**, **Statistics**, **Settings**, **Claim map**,
+**Warps** and **Remove claim**. Use **Settings** to reach members and access rules.
+Opening the map shows the selected land without moving
 you. Only **Teleport to claim** teleports you. The compass marks your actual
 chunk when it is visible; a remotely viewed map center is not your location.
 
@@ -184,7 +185,8 @@ admin-claims:
     allow-entities: false
 ```
 
-Entity interactions do not override the separate PvP or mob-killing switches.
+In 1.0.6.2-beta1 and later, Safe Zone entity interaction rights do not override
+the separate PvP or mob-killing switches.
 Safe Zone members start with the configured member-right defaults described in
 [Configuration](Configuration). Administrators can customise build, container and protected-entity
 access for each member separately.

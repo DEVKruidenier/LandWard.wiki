@@ -168,7 +168,7 @@ Use `/landward info` or check the LandWard startup banner. For available stable 
 
 **Administrator:** With `landward.admin`, `/landward update` downloads the latest verified stable asset to `plugins/LandWard/updates/`. The running JAR stays in service until you stop the server and replace it. Back up `plugins/LandWard/`, install the downloaded JAR in `plugins/` in place of the old one, start the server and confirm the version. An existing different file in the download location is preserved. See [Updating](Installation#updating).
 
-### Why didn't the updater offer a beta or a compatible upgrade for my server?
+### Why didn't the updater offer a beta or a newer release?
 
 The update command uses the latest official stable GitHub release. Drafts and prereleases are excluded. **Administrator:** Check the release's supported platform, Minecraft and Java versions before installing its JAR. For beta testing, use a separate server and a copy of your worlds and LandWard data. See [Installation](Installation) and [GitHub Releases](https://github.com/DEVKruidenier/LandWard/releases).
 

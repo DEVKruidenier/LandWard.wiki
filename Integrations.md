@@ -147,14 +147,15 @@ external placeholders. The default mappings are:
 | Combat tagger | Placeholder | Tagged value |
 | --- | --- | --- |
 | [CombatLogX](https://www.spigotmc.org/resources/combatlogx.31689/) | `%combatlogx_in_combat%` | `true` |
-| [DeluxeCombat](https://deluxecombat.com/) | `%deluxecombat_in_combat%` | `true` |
-| [PvPManager](https://www.curseforge.com/minecraft/bukkit-plugins/pvpmanager) | `%pvpmanager_combat_timeleft%` | a number greater than `0` |
+| [DeluxeCombat](https://deluxecombat.com/wiki) | `%deluxecombat_in_combat%` | `true` |
+| [PvPManager](https://github.com/ChanceSD/PvPManager) | `%pvpmanager_combat_timeleft%` | a number greater than `0` |
 | [EternalCombat](https://hangar.papermc.io/EternalCodeTeam/EternalCombat/) | `%eternalcombat_opponent%` | a non-empty opponent name |
 
-With the following settings, tagged players can continue fighting each other
-inside a normal claim until their tag expires. Tagged players also cannot
-unclaim land. If an external placeholder is unavailable, LandWard treats the
-player as not tagged so a missing expansion never blocks a command.
+With the following settings, LandWard can let two tagged players continue an
+existing fight in a Safe Zone. World and WorldGuard PvP rules still apply. Player
+lands use their own PvP rules. A combat tag also blocks unclaiming and can block
+warp travel. If a placeholder is unavailable, the internal PvP-hit tracker can
+still detect a tag on its own.
 
 ```yaml
 integrations:

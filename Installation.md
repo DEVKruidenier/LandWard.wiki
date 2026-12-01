@@ -12,7 +12,7 @@ Java 25 required.
 
 **Velocity compatibility:** LandWard runs on a supported backend server behind Velocity. Install LandWard in the backend server's `plugins/` folder.
 
-1. Download the latest `LandWard-<version>.jar` from [GitHub Releases](https://github.com/DEVKruidenier/LandWard/releases/latest) or Modrinth.
+1. Download the latest `LandWard-<version>.jar` from [GitHub Releases](https://github.com/DEVKruidenier/LandWard/releases/latest), [Hangar](https://hangar.papermc.io/Kruidenier/LandWard) or [Modrinth](https://modrinth.com/plugin/landward).
 2. Stop your server.
 3. Put the JAR in `plugins/`.
 4. Start the server once. LandWard creates its configuration and, by default, an SQLite database.
@@ -34,9 +34,10 @@ does not automatically convert a different world-storage layout.
 
 ## Choosing a download
 
-Since 1.0.2.1, GitHub, Modrinth and Hangar distribute the same compact universal
-JAR. LandWard uses the SQLite and MySQL drivers supplied by supported Paper and
-Spigot servers; no extra libraries or plugins need to be installed. Older
+Since 1.0.2.1, GitHub, Modrinth and Hangar distribute compact universal builds
+with matching release versions. LandWard uses the SQLite and MySQL drivers
+supplied by the supported server software. No separate JDBC installation is
+needed. Older
 1.0.2.0 downloads retain their original packaging. Install only one LandWard JAR
 at a time.
 

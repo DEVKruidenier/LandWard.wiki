@@ -10,13 +10,14 @@ language:
   default: en_US
   console: en_US
   use-client-locale: true
-  fallback: en_US
 ```
 
 Use full codes, with no extra spaces. YAML accepts both `fi_FI` and `"fi_FI"`;
 the shipped examples use unquoted language codes. Set `default: fi_FI` for Finnish.
 Reload with `/claimadmin reload`. Newly bundled files are copied automatically to
 `plugins/LandWard/lang/`; missing keys are added without replacing customized text.
+Missing message keys fall back to English. The legacy `language.fallback` entry
+does not select a different catalog.
 
 ## Released languages (1.0.3.0)
 

@@ -11,7 +11,7 @@ LandWard keeps the public command surface deliberately small. Players manage lan
 | Command | Description |
 | --- | --- |
 | `/claim` | Opens the LandWard GUI. If you do not own a land, it opens the create-land flow and also shows lands where you are a member. |
-| `/claim menu` | Opens your owned land’s management GUI. |
+| `/claim menu` | Opens your LandWard menu, including the create-land and member options if you do not own a land. |
 | `/claim help` | Shows the short in-game command reference. |
 | `/claim info` | Shows the installed version, author and update status. |
 | `/claim bypass` | Turns the temporary admin protection bypass on or off. It requires `landward.bypass` and resets when you log out. |

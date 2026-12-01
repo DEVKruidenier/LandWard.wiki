@@ -13,6 +13,10 @@ installed JAR version automatically; do not edit it.
 
 > **Safe updates:** Your changed values are kept when LandWard updates. New settings are added automatically; check the file after a major update.
 
+From 1.0.6.2-beta1, an invalid `config.yml` is left in place. If a live reload
+fails, LandWard keeps the running settings. Check the console, correct the YAML
+and try `/claimadmin reload` again.
+
 ## Language and storage
 
 ```yaml
@@ -36,7 +40,6 @@ See [Storage](Storage) before changing the backend.
 ```yaml
 claims:
   require-adjacent-chunks: true
-  maximum-lands-per-player: 1
   maximum-chunks-per-land: 25 # -1 means unlimited
   # LandWard is active everywhere except worlds listed here.
   disabled-worlds:
@@ -46,6 +49,9 @@ claims:
 LandWard is active in every world by default. List only worlds where it should
 be off, such as creative or minigame worlds. `myworld` is only an example; you
 can remove it.
+
+Each player can own one land and belong to multiple other lands.
+The legacy `claims.maximum-lands-per-player` entry does not change this limit.
 
 ## Payments and rename cost
 
