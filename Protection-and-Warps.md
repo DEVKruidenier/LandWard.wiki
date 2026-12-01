@@ -111,10 +111,13 @@ the teleport executes. LandWard requires an already loaded world. Previously
 generated destination chunks can be loaded without generating new terrain;
 unavailable or ungenerated chunks are rejected. The player needs solid
 support and clear standing space, using actual collision shapes so carpets,
-slabs and low indoor ceilings are checked at their precise height. Fire, lava,
-suffocation and other known
-hazards. Unsafe or unavailable targets fail with localized feedback; no fallback
-teleport is attempted. Existing land-owner teleport remains available separately.
+slabs and low indoor ceilings are checked at their precise height. Fire, lava
+and other known hazards make a landing unsafe. From **1.0.6.2-beta2**, if the
+saved height is unsafe, LandWard can use a safe surface up to one block below at
+the same horizontal position. This also covers a warp saved on furniture that
+has since been removed. The saved position and facing stay the same. If LandWard
+finds no safe landing, it shows a message and leaves the player where they are.
+Land-owner teleport remains a separate action.
 
 ### Persistence and cleanup
 
