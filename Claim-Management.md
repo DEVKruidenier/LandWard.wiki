@@ -185,7 +185,7 @@ admin-claims:
     allow-entities: false
 ```
 
-In 1.0.6.2-beta1 and later, Safe Zone entity interaction rights do not override
+In 1.0.6.2 and later, Safe Zone entity interaction rights do not override
 the separate PvP or mob-killing switches.
 Safe Zone members start with the configured member-right defaults described in
 [Configuration](Configuration). Administrators can customise build, container and protected-entity

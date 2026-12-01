@@ -19,7 +19,7 @@ members may travel; `landward.admin` enables travel through ClaimAdmin. See
 
 `landward.bypass` is permission to *toggle* the bypass, not a permanent bypass. An operator must run `/claim bypass` and receives clear feedback when it is enabled or disabled. The state resets when that player leaves the server, preventing accidental edits in another player’s land.
 
-From 1.0.6.2-beta1, permission removal also ends the active bypass. Enable it
+From 1.0.6.2, permission removal also ends the active bypass. Enable it
 again explicitly after permission is restored.
 
 ## Land membership

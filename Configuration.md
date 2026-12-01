@@ -13,7 +13,7 @@ installed JAR version automatically; do not edit it.
 
 > **Safe updates:** Your changed values are kept when LandWard updates. New settings are added automatically; check the file after a major update.
 
-From 1.0.6.2-beta1, an invalid `config.yml` is left in place. If a live reload
+From 1.0.6.2, an invalid `config.yml` is left in place. If a live reload
 fails, LandWard keeps the running settings. Check the console, correct the YAML
 and try `/claimadmin reload` again.
 
@@ -50,7 +50,7 @@ LandWard is active in every world by default. List only worlds where it should
 be off, such as creative or minigame worlds. `myworld` is only an example; you
 can remove it.
 
-From **1.0.6.2-beta3**, the world switch also pauses personal block protection.
+From **1.0.6.2**, the world switch also pauses personal block protection.
 Re-enabling a world restores its valid stored locks.
 
 Each player can own one land and belong to multiple other lands.
