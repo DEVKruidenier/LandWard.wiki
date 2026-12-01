@@ -50,6 +50,9 @@ LandWard is active in every world by default. List only worlds where it should
 be off, such as creative or minigame worlds. `myworld` is only an example; you
 can remove it.
 
+From **1.0.6.2-beta3**, the world switch also pauses personal block protection.
+Re-enabling a world restores its valid stored locks.
+
 Each player can own one land and belong to multiple other lands.
 The legacy `claims.maximum-lands-per-player` entry does not change this limit.
 

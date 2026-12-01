@@ -205,6 +205,11 @@ up the corresponding obsolete records. Placement ownership continues to be
 recorded so enabling the feature does not let members seize new shared storage.
 Re-enabling uses current membership and ownership, not cached former-owner rights.
 
+From **1.0.6.2-beta3**, disabling LandWard for a world under **Active worlds**
+also pauses personal block protection in that world. Valid locks apply again
+when the world is enabled. LandWard still tracks ordinary block replacements
+and removal so a lock cannot reappear on a different block.
+
 SQLite, MySQL and MariaDB store locks, unit positions, sharing lists and placement
 generations. LandWard migration verification and versioned backups include all
 these records. An uncertain or failed write denies access to the affected

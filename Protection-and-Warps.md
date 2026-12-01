@@ -119,6 +119,11 @@ has since been removed. The saved position and facing stay the same. If LandWard
 finds no safe landing, it shows a message and leaves the player where they are.
 Land-owner teleport remains a separate action.
 
+From **1.0.6.2-beta3**, warp feedback tells you why travel stopped. If the
+destination world is disabled, an administrator can enable it from
+**Active worlds**. An unloaded world needs to be loaded first. If the landing
+is unsafe, an owner can clear the area or recreate the warp at a safe spot.
+
 ### Persistence and cleanup
 
 SQLite and MySQL/MariaDB store precise warps and environmental overrides. Both
