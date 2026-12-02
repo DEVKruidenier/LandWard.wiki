@@ -21,6 +21,8 @@ The information book in your land's main menu is centered above the action butto
 
 In ClaimAdmin, Player Claims, Safe Zones and Settings sit together at the top center. The middle row is empty. The bottom center groups Worlds, Delete and Reload in that order.
 
+From **1.0.6.3-beta2**, the ClaimAdmin main menu has a close button. The back arrow is available in its submenus.
+
 Player-land and Safe Zone settings occupy the top row in this order: PvP, building, containers, doors, signs and interactions, entity interactions, passive mobs, hostile mobs, and hostile mob spawning. One empty gray-glass row separates these controls from member management in the bottom row.
 
 Hover over a button to read what it does before clicking. Settings explain their
