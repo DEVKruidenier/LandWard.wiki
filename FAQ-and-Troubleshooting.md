@@ -108,7 +108,7 @@ If the menu says **Unavailable**, the current world's PvP setting or an effectiv
 
 ### Why does a Safe Zone behave differently from a player land?
 
-Purple map entries are server-owned Safe Zones. Their public access and per-member rights are set in ClaimAdmin, separately from player lands. **Administrator:** Check Safe Zone settings and the player's role before changing broader server rules. Safe Zones can be created over vanilla spawn protection or WorldGuard overlap restrictions for *claim creation*. WorldGuard's gameplay protections still apply. See [Claim Management](Claim-Management) and [Integrations](Integrations).
+Safe Zone map entries show the zone's name and number. From 1.0.7.0 each zone has its own map color and access rules. **Administrator:** Open the selected zone in ClaimAdmin to check its public settings and the player's member rights. Safe Zones can be created over vanilla spawn protection or WorldGuard overlap restrictions for *claim creation*. WorldGuard's gameplay protections still apply. See [Claim Management](Claim-Management) and [Integrations](Integrations).
 
 ## Database and persistence
 

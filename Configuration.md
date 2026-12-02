@@ -119,7 +119,7 @@ admin-claims:
 ```
 
 Admin claims are server-owned Safe Zones, for example at spawn. Starting in
-1.0.7.0-beta1, **Admin claims** in ClaimAdmin lists each zone separately.
+1.0.7.0, **Admin claims** in ClaimAdmin lists each zone separately.
 `default-name`, `member-rights`, `environment` and `protection` supply
 defaults when a zone is created. Keep `default-name: ''` to show the translated
 Safe Zone name. Change an existing zone's public rules, environment, name and

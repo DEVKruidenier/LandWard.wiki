@@ -28,7 +28,7 @@ For the complete player flow—creating a land, the native anvil screen, chunk-m
 
 | Command | Description |
 | --- | --- |
-| `/claimadmin` | Opens ClaimAdmin: player claims, purple Safe Zones and active-world controls. Requires `landward.admin`. |
+| `/claimadmin` | Opens ClaimAdmin for player claims, color-coded Safe Zones and active-world controls. Requires `landward.admin`. |
 | `/claimadmin reload` | Reloads configuration, language files and map layers. Requires `landward.admin`. |
 | `/claimadmin migrate <sqlite\|mysql> confirm` | Live migration to the configured target backend (empty or exactly matching the source). Players stay online; LandWard briefly pauses claim changes. Requires `landward.admin` and `landward.dbadmin`. |
 | `/claimadmin storage status <sqlite\|mysql>` | Checks the configured backend and whether its LandWard tables contain data. Requires `landward.admin` and `landward.dbadmin`. |

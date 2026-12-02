@@ -72,7 +72,7 @@ certificate or hostname.
 This moves all player lands, chunks, Safe Zones, members and settings from
 `landward.db` to MySQL/MariaDB.
 
-Starting in 1.0.7.0-beta1, migration and backups also preserve each Safe Zone's
+Starting in 1.0.7.0, migration and backups also preserve each Safe Zone's
 number, custom name or translated default, and public rules. LandWard can read
 backups from earlier versions.
 

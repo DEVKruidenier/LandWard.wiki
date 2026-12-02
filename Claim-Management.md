@@ -11,7 +11,7 @@ Menus use a compact layout with gray glass in unused slots. Settings follow the 
 
 The bottom row contains navigation, including on chunk maps. Access settings place member management in the center of that row. The player and admin main menus put their hopper delete button in the bottom center. A barrier closes the menu. Lists remember your page when returning from management and move back to the last valid page if the final entry is removed.
 
-From **1.0.6.3-beta1**, choose **Rename land** (the name tag) in the middle row of your own land's main menu, next to **Block Protection** when that button is available. The back arrow is available in submenus. In earlier versions, use **Settings → Access and members → Rename land**.
+From **1.0.7.0**, choose **Rename land** (the name tag) in the middle row of your own land's main menu, next to **Block Protection** when that button is available. The back arrow is available in submenus. In earlier versions, use **Settings → Access and members → Rename land**.
 
 Lists of worlds, lands and members resize to their contents. Larger lists have red glass for the previous page and blue glass for the next page in the bottom row. The arrow is the back button.
 
@@ -21,7 +21,7 @@ The information book in your land's main menu is centered above the action butto
 
 In ClaimAdmin, Player Claims, Safe Zones and Settings sit together at the top center. The middle row is empty. The bottom center groups Worlds, Delete and Reload in that order.
 
-From **1.0.6.3-beta2**, the ClaimAdmin main menu has a close button. The back arrow is available in its submenus.
+From **1.0.7.0**, the ClaimAdmin main menu has a close button. The back arrow is available in its submenus.
 
 Player-land and Safe Zone settings occupy the top row in this order: PvP, building, containers, doors, signs and interactions, entity interactions, passive mobs, hostile mobs, and hostile mob spawning. One empty gray-glass row separates these controls from member management in the bottom row.
 
@@ -146,11 +146,11 @@ has no members, so the clip shows the empty list and the Back button.
 
 ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard.
 
-Starting in 1.0.7.0-beta1, open **Admin claims** and choose **Create Safe Zone** while standing in an unclaimed chunk in a world managed by LandWard. The current chunk becomes the first chunk of the new zone. Select a zone from the list to open its map, settings and members or to rename, reset the name or remove the zone. The map adds free chunks to the selected zone and can remove its individual chunks. Removing the whole zone requires confirmation.
+From **1.0.7.0**, open **Admin claims** and choose **Create Safe Zone** while standing in an unclaimed chunk in a world managed by LandWard. The current chunk becomes the first chunk of the new zone. Select a zone from the list to open its map, settings and members or to rename, reset the name or remove the zone. The map adds free chunks to the selected zone and can remove its individual chunks. Removing the whole zone requires confirmation.
 
 Each zone has a persistent number and map color. Its tooltip shows the name, number and chunk coordinates. **Restore default name** returns the selected zone to the translated Safe Zone name. Several zones can share that name and retain their own chunks, public rules and trusted members. Existing zones keep their stored name until an administrator renames or resets it.
 
-Starting in 1.0.7.0-beta2, choose the **Teleport to claim** ender pearl in the selected zone's menu to travel to that zone. Opening its map keeps you at your current location.
+Choose the **Teleport to claim** ender pearl in the selected zone's menu to travel to that zone. Opening its map keeps you at your current location.
 
 Selecting a player land opens its full management menu. It includes
 **Teleport to claim**, **Change owner**, **Statistics**, **Settings**, **Claim map**,
