@@ -1,4 +1,4 @@
-![LandWard banner](images/landward-banner-v2.png)
+![LandWard banner](images/landward-banner-v3.png)
 
 # LandWard
 
