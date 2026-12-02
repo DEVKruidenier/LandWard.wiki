@@ -59,7 +59,7 @@ the available buttons and opens **Land settings**.
 | Green | A chunk owned by your land. |
 | Grey | An unclaimed chunk that may be eligible to claim. |
 | Red | A chunk owned by another player. |
-| Purple | A server-owned Safe Zone (admin claim). |
+| Purple, blue, orange and other zone colors | A server-owned Safe Zone (admin claim). |
 
 The tooltip shows the chunk coordinates and owner. By default, you can only
 claim a chunk next to one you already own. Unclaiming always asks for
@@ -144,7 +144,11 @@ has no members, so the clip shows the empty list and the Back button.
 
 ## Administration and Safe Zones
 
-ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard. The map lets you add free chunks or remove individual chunks; removing the complete land requires confirmation. Safe Zones have their own map and can also be removed together after confirmation.
+ClaimAdmin keeps server-owned Safe Zones separate from player claims. Administrators can review player claims, manage Safe Zones and choose which worlds use LandWard.
+
+Starting in 1.0.7.0-beta1, open **Admin claims** and choose **Create Safe Zone** while standing in an unclaimed chunk in a world managed by LandWard. The current chunk becomes the first chunk of the new zone. Select a zone from the list to open its map, settings and members or to rename, reset the name or remove the zone. The map adds free chunks to the selected zone and can remove its individual chunks. Removing the whole zone requires confirmation.
+
+Each zone has a persistent number and map color. Its tooltip shows the name, number and chunk coordinates. **Restore default name** returns the selected zone to the translated Safe Zone name. Several zones can share that name and retain their own chunks, public rules and trusted members. Existing zones keep their stored name until an administrator renames or resets it.
 
 Selecting a player land opens its full management menu. It includes
 **Teleport to claim**, **Change owner**, **Statistics**, **Settings**, **Claim map**,
@@ -168,8 +172,9 @@ settings, map and warps. The red removal tooltip explains the confirmation.
 
 ![The controls for a selected player claim.](images/gui-showcase/1.0.6.0-beta9/landward-admin-player-claim.gif)
 
-The **Safe Zone map** shows server-owned chunks in purple. The direction
-buttons move the map view while you stay in place.
+The **Safe Zone map** uses one color for each nearby zone, starting with purple,
+blue and orange. The palette repeats after eight colors. The direction buttons
+move the map view while you stay in place. The clip shows the earlier single-zone map.
 
 ![Navigating the Safe Zone map.](images/gui-showcase/1.0.6.0-beta9/landward-safe-zone-map.gif)
 

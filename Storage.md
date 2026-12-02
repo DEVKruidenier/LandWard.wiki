@@ -72,6 +72,10 @@ certificate or hostname.
 This moves all player lands, chunks, Safe Zones, members and settings from
 `landward.db` to MySQL/MariaDB.
 
+Starting in 1.0.7.0-beta1, migration and backups also preserve each Safe Zone's
+number, custom name or translated default, and public rules. LandWard can read
+backups from earlier versions.
+
 1. **Create an empty MySQL/MariaDB database and account.** Do not reuse a database that belongs to another plugin.
 2. **Edit only the nested `mysql:` connection details** in `plugins/LandWard/config.yml`—host, port, database, username, password, TLS and pool size. Leave the storage type set to SQLite:
 

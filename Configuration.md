@@ -118,13 +118,14 @@ admin-claims:
     allow-hostile-mob-spawns: false
 ```
 
-Admin claims are purple server-owned Safe Zones, for example at spawn. Manage
-them through the separate **Admin claims** map. Public protection can be changed
-in ClaimAdmin. `member-rights` supplies the initial rights for members of a new
-Safe Zone; administrators can customise each trusted member separately. Changing
-these member-right defaults does not overwrite existing members' saved rights.
-The public protection switches apply to all Safe Zones, including existing ones,
-when the configuration is reloaded or changed through ClaimAdmin.
+Admin claims are server-owned Safe Zones, for example at spawn. Starting in
+1.0.7.0-beta1, **Admin claims** in ClaimAdmin lists each zone separately.
+`default-name`, `member-rights`, `environment` and `protection` supply
+defaults when a zone is created. Keep `default-name: ''` to show the translated
+Safe Zone name. Change an existing zone's public rules, environment, name and
+member rights through its management menu. During the upgrade LandWard keeps
+existing zones and members and initializes each zone with the existing public
+rules.
 
 ## Integrations and updates
 
