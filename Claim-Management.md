@@ -150,6 +150,8 @@ Starting in 1.0.7.0-beta1, open **Admin claims** and choose **Create Safe Zone**
 
 Each zone has a persistent number and map color. Its tooltip shows the name, number and chunk coordinates. **Restore default name** returns the selected zone to the translated Safe Zone name. Several zones can share that name and retain their own chunks, public rules and trusted members. Existing zones keep their stored name until an administrator renames or resets it.
 
+Starting in 1.0.7.0-beta2, choose the **Teleport to claim** ender pearl in the selected zone's menu to travel to that zone. Opening its map keeps you at your current location.
+
 Selecting a player land opens its full management menu. It includes
 **Teleport to claim**, **Change owner**, **Statistics**, **Settings**, **Claim map**,
 **Warps** and **Remove claim**. Use **Settings** to reach members and access rules.
