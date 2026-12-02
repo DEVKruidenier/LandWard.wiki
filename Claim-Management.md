@@ -9,7 +9,9 @@ LandWard is intentionally built around the Minecraft inventory GUI. There are no
 
 Menus use a compact layout with gray glass in unused slots. Settings follow the fixed order described below. Back navigation is at the bottom-left; the close button is at the bottom-right. The ordinary chunk map initially places the current-chunk compass at slot 22 and uses its bottom-left arrow to return.
 
-The bottom row contains navigation, including on chunk maps. Settings menus also place member management and player-land renaming in the center of that row, between back and close. The player and admin main menus put their hopper delete button in the bottom center; a barrier closes the menu. Lists remember your page when returning from management and move back to the last valid page if the final entry is removed.
+The bottom row contains navigation, including on chunk maps. Access settings place member management in the center of that row. The player and admin main menus put their hopper delete button in the bottom center. A barrier closes the menu. Lists remember your page when returning from management and move back to the last valid page if the final entry is removed.
+
+From **1.0.6.3-beta1**, choose **Rename land** (the name tag) in the middle row of your own land's main menu, next to **Block Protection** when that button is available. The back arrow is available in submenus. In earlier versions, use **Settings → Access and members → Rename land**.
 
 Lists of worlds, lands and members resize to their contents. Larger lists have red glass for the previous page and blue glass for the next page in the bottom row. The arrow is the back button.
 
@@ -19,7 +21,7 @@ The information book in your land's main menu is centered above the action butto
 
 In ClaimAdmin, Player Claims, Safe Zones and Settings sit together at the top center. The middle row is empty. The bottom center groups Worlds, Delete and Reload in that order.
 
-Player-land and Safe Zone settings occupy the top row in this order: PvP, building, containers, doors, signs and interactions, entity interactions, passive mobs, hostile mobs, and hostile mob spawning. One empty gray-glass row separates these from member management and player-land renaming, centered in the bottom row between back and close.
+Player-land and Safe Zone settings occupy the top row in this order: PvP, building, containers, doors, signs and interactions, entity interactions, passive mobs, hostile mobs, and hostile mob spawning. One empty gray-glass row separates these controls from member management in the bottom row.
 
 Hover over a button to read what it does before clicking. Settings explain their
 effect, with scope information for individual members and public Safe Zone access
