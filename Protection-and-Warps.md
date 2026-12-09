@@ -119,6 +119,9 @@ has since been removed. The saved position and facing stay the same. If LandWard
 finds no safe landing, it shows a message and leaves the player where they are.
 Land-owner teleport remains a separate action.
 
+The Minecraft 26.4 compatibility beta checks for brittle ice and icicles at
+the landing position.
+
 From **1.0.6.2**, warp feedback tells you why travel stopped. If the
 destination world is disabled, an administrator can enable it from
 **Active worlds**. An unloaded world needs to be loaded first. If the landing

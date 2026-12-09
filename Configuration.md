@@ -129,6 +129,10 @@ rules.
 
 ## Integrations and updates
 
+The Minecraft 26.4 compatibility beta applies the **Mob block changes** rule
+to block formation caused by mobs, including freezing where the server emits
+the corresponding event.
+
 See [Languages](Languages) for all available language codes, English defaults
 and the language catalogs included in 1.0.4.0.
 
