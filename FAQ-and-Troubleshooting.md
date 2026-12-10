@@ -96,7 +96,7 @@ Move to a world where claims are enabled. **Administrator:** Check **Active worl
 
 ### Why can't I claim near spawn or inside a WorldGuard region?
 
-One chunk can overlap protection even when your exact position looks free. Try a chunk fully outside spawn or the WorldGuard region. **Administrator:** Check `server.properties` and `integrations.vanilla-spawn-protection.enabled`, then inspect the effective WorldGuard region. LandWard can reserve the primary world's vanilla spawn area and refuse overlapping player claims. Use ClaimAdmin to designate a server-owned Safe Zone where appropriate. See [spawn protection and WorldGuard](Integrations#vanilla-spawn-protection-and-essentialsx).
+One chunk can overlap protection even when your exact position looks free. Try a chunk fully outside spawn or the WorldGuard region. From LandWard 1.1.0.0, the spawn-protection message tells you to move farther from spawn and choose a chunk entirely outside the protected area. **Administrator:** Check `server.properties` and `integrations.vanilla-spawn-protection.enabled`, then inspect the effective WorldGuard region. LandWard can reserve the primary world's vanilla spawn area and refuse overlapping player claims. With `/claimadmin` and `landward.admin`, you can designate a server-owned Safe Zone inside vanilla spawn protection. See [spawn protection and WorldGuard](Integrations#vanilla-spawn-protection-and-essentialsx).
 
 ### Why is building blocked even though LandWard allows it?
 

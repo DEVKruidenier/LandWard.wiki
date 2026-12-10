@@ -21,12 +21,15 @@ Java 25 required.
 
 At startup, the LandWard banner shows the active storage type and the number of loaded claims. If the database cannot be reached, check the server log before changing any data files.
 
-## Minecraft 26.4 beta testing
+## Minecraft 26.4
 
-LandWard 1.1.0.0-beta1 is for testing Minecraft 26.4 with Java 25.
-Use a separate test server and copies of your worlds and LandWard data.
-See the compatibility results for your exact server build before testing.
-The stable requirements are listed above.
+LandWard 1.1.0.0 was tested on these Minecraft 26.4 server builds with Java 25.
+
+- Paper 26.4 alpha build 58
+- Purpur 26.4 build 2663
+- Spigot and CraftBukkit 26.4 built with BuildTools #4671
+
+Folia support currently covers Minecraft 26.2 and 26.3. Check that each optional integration also supports your server build before upgrading.
 
 ## Folia and CraftBukkit
 

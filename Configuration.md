@@ -129,7 +129,7 @@ rules.
 
 ## Integrations and updates
 
-The Minecraft 26.4 compatibility beta applies the **Mob block changes** rule
+On Minecraft 26.4, LandWard 1.1.0.0 applies the **Mob block changes** rule
 to block formation caused by mobs, including freezing where the server emits
 the corresponding event.
 

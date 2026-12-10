@@ -5,7 +5,7 @@ No additional protection plugin, command, sign or special item is required.
 
 ## Protecting a block
 
-In the Minecraft 26.4 compatibility beta, personal protection on a playlist
+From LandWard 1.1.0.0 on Minecraft 26.4, personal protection on a playlist
 chest also applies to the jukebox it supplies. Land permissions still apply.
 
 Open your land menu, choose **Block Protection → Protect Block**, then right-click
