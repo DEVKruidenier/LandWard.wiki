@@ -31,14 +31,12 @@ LandWard is an open-source Paper, Purpur, Bukkit, Folia and Spigot plugin for su
 
 ## Requirements
 
-- Paper 26.2 / 26.3
-- Purpur 26.2 / 26.3
-- Bukkit (CraftBukkit) 26.2 / 26.3
+- Paper 26.2 / 26.3 / 26.4
+- Purpur 26.2 / 26.3 / 26.4
+- Bukkit (CraftBukkit) 26.2 / 26.3 / 26.4
 - Folia 26.2 / 26.3
-- Spigot 26.2 / 26.3
+- Spigot 26.2 / 26.3 / 26.4
 - Java 25 or newer
-
-For Minecraft 26.4 compatibility, see the [installation guide](Installation#minecraft-264).
 
 **Velocity compatibility:** LandWard runs on a supported backend server behind Velocity. Install LandWard in the backend server's `plugins/` folder.
 

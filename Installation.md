@@ -2,11 +2,11 @@
 
 **Supported servers:**
 
-- Paper 26.2 / 26.3
-- Purpur 26.2 / 26.3
-- Bukkit (CraftBukkit) 26.2 / 26.3
+- Paper 26.2 / 26.3 / 26.4
+- Purpur 26.2 / 26.3 / 26.4
+- Bukkit (CraftBukkit) 26.2 / 26.3 / 26.4
 - Folia 26.2 / 26.3
-- Spigot 26.2 / 26.3
+- Spigot 26.2 / 26.3 / 26.4
 
 Java 25 required.
 
